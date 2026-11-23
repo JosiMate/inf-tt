@@ -7,9 +7,9 @@
  "zadania": [
   {
    "nr": 1,
-   "tytul": "Edycja rastrowa na warstwach i maskowanie",
-   "poziom": "wymagania konieczne i podstawowe · oceny 2–3",
-   "polecenie": "Wykonaj fotomontaż dwóch obrazów w programie grafiki rastrowej z wykorzystaniem masek warstw i łagodnych pędzli.",
+   "tytul": "Zdjęcie: format, rozmiar, edycja i maska warstwy",
+   "poziom": "wymagania konieczne, podstawowe i rozszerzające · oceny 2–4",
+   "polecenie": "Ćwiczenia 1 i 2. Porównaj rozmiary jednego zdjęcia zapisanego w różnych formatach, popraw zdjęcie (kadrowanie, prostowanie, jasność, retusz), a na ocenę 4 połącz dwa zdjęcia maską warstwy.",
    "pola": [
     {
      "typ": "tabela",
@@ -17,7 +17,12 @@
       [
        "z1_formaty",
        "Użyty format i rozdzielczość",
-       "np. PNG, 1920x1080, 300 DPI"
+       "np. JPEG jakość 90, 1200 × 800 px, 240 KB"
+      ],
+      [
+       "z1_rozmiar",
+       "Rozmiar bez kompresji — obliczenie",
+       "szerokość × wysokość × 3 B = …"
       ],
       [
        "z1_maska",
@@ -27,47 +32,53 @@
      ]
     },
     {
+     "typ": "tekst",
+     "id": "z1_wybor",
+     "wiersze": 2,
+     "pytanie": "Który plik z ćwiczenia 1 wstawisz na stronę szkoły i dlaczego?"
+    },
+    {
      "typ": "zrzut",
      "id": "z1_zrzut",
-     "opis": "Zrzut ekranu programu graficznego z widocznym panelem warstw i masek"
+     "opis": "okno programu graficznego z widocznym panelem warstw (na ocenę 4 — z maską warstwy)"
     }
    ]
   },
   {
    "nr": 2,
-   "tytul": "Grafika wektorowa i krzywe Beziera",
-   "poziom": "wymagania rozszerzające · ocena 4",
-   "polecenie": "Zaprojektuj wektorowy logotyp lub ikonę przy użyciu narzędzia pióra (krzywe Beziera) i wyeksportuj do SVG.",
+   "tytul": "Logo z krzywych Béziera",
+   "poziom": "wymagania podstawowe i rozszerzające · oceny 3–4",
+   "polecenie": "Ćwiczenie 3. Narysuj w Inkscape logo z co najmniej trzech obiektów, w tym kształtu z pióra. Na ocenę 4 — z obrysem przedmiotu z własnego zdjęcia. Zapisz SVG i wyeksportuj PNG z przezroczystym tłem.",
    "pola": [
     {
      "typ": "tekst",
      "id": "z2_wektor",
      "wiersze": 3,
-     "pytanie": "Opisz zalety formatu SVG w zastosowaniach na stronach internetowych:"
+     "pytanie": "Dlaczego logo na stronę lepiej zapisać jako SVG niż jako JPEG? Podaj dwa powody."
     },
     {
      "typ": "zrzut",
      "id": "z2_zrzut",
-     "opis": "Widok wektorowego obiektu z zaznaczonymi węzłami krzywej"
+     "opis": "logo z zaznaczoną krzywą i widocznymi węzłami (narzędzie Edycja węzłów)"
     }
    ]
   },
   {
    "nr": 3,
    "tytul": "Scena 3D, materiały i render",
-   "poziom": "wymagania dopełniające · ocena 5",
-   "polecenie": "Stwórz prostą scenę trójwymiarową w programie 3D, nałóż materiały, ustaw oświetlenie i wykonaj render do pliku PNG.",
+   "poziom": "wymagania podstawowe, rozszerzające i dopełniające · oceny 3–5",
+   "polecenie": "Ćwiczenie 4. Zbuduj w Blenderze scenę z co najmniej trzech brył z materiałami, ustaw światło i kamerę i wyrenderuj ją do PNG. Na ocenę 4 — z bryłą obrotową, na ocenę 5 — z modelem budynku z otworami wyciętymi modyfikatorem Boolean.",
    "pola": [
     {
      "typ": "tekst",
      "id": "z3_render",
      "wiersze": 3,
-     "pytanie": "Czym różni się cykl renderowania silnikiem Raytracing od silnika czasu rzeczywistego (Rasterization)?"
+     "pytanie": "Czym różni się render w Cycles (śledzenie promieni) od renderu w EEVEE (rasteryzacja)? Co zauważyłeś na swoich obrazach?"
     },
     {
      "typ": "zrzut",
      "id": "z3_zrzut",
-     "opis": "Render końcowy sceny 3D"
+     "opis": "render końcowy sceny 3D"
     }
    ]
   }

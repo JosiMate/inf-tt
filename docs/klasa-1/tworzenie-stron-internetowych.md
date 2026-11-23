@@ -103,11 +103,11 @@ i odśwież stronę (++f5++).
         CSS (sekcja 6), nie spacje w kodzie.
 
 <div class="html-podglad" markdown="0" data-wysokosc="110">
-<script type="text/plain" data-jezyk="html">
+<textarea hidden data-jezyk="html">
 <p>Ala      ma
 kota.</p>
 <p>To jest <strong>ważny</strong> akapit.</p>
-</script>
+</textarea>
 </div>
 
 ---
@@ -258,7 +258,7 @@ i widać go, gdy obrazu nie da się wyświetlić.
         numery.
 
 <div class="html-podglad" markdown="0" data-wysokosc="260">
-<script type="text/plain" data-jezyk="html">
+<textarea hidden data-jezyk="html">
 <h2>Moje przedmioty</h2>
 <ol>
   <li>Przedmioty zawodowe
@@ -274,7 +274,7 @@ i widać go, gdy obrazu nie da się wyświetlić.
   <tr><th>Godzina</th><th>Przedmiot</th></tr>
   <tr><td>8:00</td><td>Informatyka</td></tr>
 </table>
-</script>
+</textarea>
 </div>
 
 ---
@@ -340,15 +340,15 @@ zapisana **później**.
         od selektora elementu, więc kolejność nie ma znaczenia.
 
 <div class="html-podglad" markdown="0" data-wysokosc="110">
-<script type="text/plain" data-jezyk="html">
+<textarea hidden data-jezyk="html">
 <p>Pierwszy</p>
 <p class="uwaga">Drugi</p>
-</script>
-<script type="text/plain" data-jezyk="css">
+</textarea>
+<textarea hidden data-jezyk="css">
 p { color: blue; }
 .uwaga { color: red; }
 p { color: green; }
-</script>
+</textarea>
 </div>
 
 ---
@@ -400,11 +400,11 @@ Po dopisaniu `box-sizing: border-box;` wartość `width` obejmuje treść,
         modelu pudełkowego w zakładce *Obliczone* (*Computed*).
 
 <div class="html-podglad" markdown="0" data-wysokosc="230">
-<script type="text/plain" data-jezyk="html">
+<textarea hidden data-jezyk="html">
 <div class="pudelko">content-box</div>
 <div class="pudelko nowe">border-box</div>
-</script>
-<script type="text/plain" data-jezyk="css">
+</textarea>
+<textarea hidden data-jezyk="css">
 .pudelko {
   width: 200px;
   padding: 20px;
@@ -415,7 +415,7 @@ Po dopisaniu `box-sizing: border-box;` wartość `width` obejmuje treść,
 .nowe {
   box-sizing: border-box;
 }
-</script>
+</textarea>
 </div>
 
 ---
@@ -451,14 +451,14 @@ wyśrodkowania.
         miejsce jest też przy krawędziach.
 
 <div class="html-podglad" markdown="0" data-wysokosc="90">
-<script type="text/plain" data-jezyk="html">
+<textarea hidden data-jezyk="html">
 <nav class="menu">
   <a href="#">Start</a>
   <a href="#">Galeria</a>
   <a href="#">Kontakt</a>
 </nav>
-</script>
-<script type="text/plain" data-jezyk="css">
+</textarea>
+<textarea hidden data-jezyk="css">
 .menu {
   display: flex;
   justify-content: space-between;
@@ -473,7 +473,7 @@ wyśrodkowania.
 .menu a:hover {
   background-color: #0d47a1;
 }
-</script>
+</textarea>
 </div>
 
 ### Grid — siatka wierszy i kolumn
@@ -523,14 +523,14 @@ ekranie:
         360 px i zostaną trzy wąskie kolumny. Sprawdź to w okienku.
 
 <div class="html-podglad" markdown="0" data-wysokosc="300">
-<script type="text/plain" data-jezyk="html">
+<textarea hidden data-jezyk="html">
 <div class="karty">
   <article class="karta"><h3>HTML</h3><p>Treść i struktura.</p></article>
   <article class="karta"><h3>CSS</h3><p>Wygląd i układ.</p></article>
   <article class="karta"><h3>JS</h3><p>Zachowanie strony.</p></article>
 </div>
-</script>
-<script type="text/plain" data-jezyk="css">
+</textarea>
+<textarea hidden data-jezyk="css">
 .karty {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -544,7 +544,7 @@ ekranie:
 @media (max-width: 600px) {
   .karty { grid-template-columns: 1fr; }
 }
-</script>
+</textarea>
 </div>
 
 Na komputerze stronę na wąskim ekranie sprawdzisz w ++f12++ → ikona

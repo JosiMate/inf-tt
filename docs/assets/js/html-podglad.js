@@ -1,15 +1,21 @@
 /* Podgląd HTML i CSS na żywo — uczeń zmienia kod, strona obok odświeża się sama.
  *
- * Autorowanie w Markdownie (kod w znacznikach script, żeby Markdown go nie ruszał):
+ * Autorowanie w Markdownie (kod w ukrytych polach textarea, żeby Markdown go nie ruszał):
  *
  *     <div class="html-podglad" markdown="0" data-wysokosc="220">
- *     <script type="text/plain" data-jezyk="html">
+ *     <textarea hidden data-jezyk="html">
  *     <h1>Witaj</h1>
- *     </script>
- *     <script type="text/plain" data-jezyk="css">
+ *     </textarea>
+ *     <textarea hidden data-jezyk="css">
  *     h1 { color: teal; }
- *     </script>
+ *     </textarea>
  *     </div>
+ *
+ * NIE używaj tu <script type="text/plain">: przy przejściu z menu (navigation.instant)
+ * Material podmienia każdy <script> w treści na nowy, bez atrybutów, i wykonuje go
+ * jako JavaScript — kod HTML i CSS daje błąd składni, a podgląd zostaje pusty.
+ * Stary zapis jest nadal czytany (gdy strona ładuje się wprost z adresu).
+ * W treści pola nie może wystąpić „</textarea>”, a encje (&amp;) trzeba podwoić.
  *
  * Bloku CSS może nie być. data-wysokosc — wysokość podglądu w pikselach
  * (domyślnie 200). Podgląd działa w ramce z atrybutem sandbox bez skryptów:
@@ -44,7 +50,9 @@
     if (host.dataset.gotowe) return;
     host.dataset.gotowe = "1";
     const zrodla = {};
-    host.querySelectorAll("script[data-jezyk]").forEach((s) => { zrodla[s.dataset.jezyk] = bezWciecia(s.textContent); });
+    host.querySelectorAll("textarea[data-jezyk], script[data-jezyk]").forEach((s) => {
+      zrodla[s.dataset.jezyk] = bezWciecia(s.tagName === "TEXTAREA" ? s.value : s.textContent);
+    });
     const wys = parseInt(host.dataset.wysokosc, 10) || 200;
     const pola = ["html", "css"].filter((j) => j in zrodla);
     host.innerHTML = `
