@@ -73,6 +73,11 @@ otwierasz, klikając nazwę tematu.
     "plik": "grafy",
     "tytul": "Klasa 3 · Grafy. Znajdowanie najkrótszej drogi",
     "url": "../klasa-3/grafy/#karta"
+  },
+  {
+    "plik": "reprezentacja-liczb",
+    "tytul": "Klasa 3 · Reprezentacja liczb rzeczywistych",
+    "url": "../klasa-3/reprezentacja-liczb/#karta"
   }
 ]
 </script>

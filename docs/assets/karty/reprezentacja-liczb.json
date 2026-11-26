@@ -1,0 +1,43 @@
+{
+ "id": "inf-tt-reprezentacja-liczb",
+ "tytul": "Reprezentacja liczb rzeczywistych w komputerze",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres rozszerzony · klasa 3",
+ "klasa": "3TT",
+ "sufiks": "REPREZENTACJA-LICZB",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Ćwiczenie 1",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 1. Polecenie dla ucznia.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z1_odpowiedz",
+     "wiersze": 3,
+     "pytanie": "Pytanie do ćwiczenia 1."
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Samoocena",
+   "poziom": "",
+   "polecenie": "Krótko i szczerze — to nie jest oceniane na stopień.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "s_zaskoczenie",
+     "wiersze": 2,
+     "pytanie": "Co najbardziej zaskoczyło cię w tym temacie?"
+    },
+    {
+     "typ": "tekst",
+     "id": "s_wniosek",
+     "wiersze": 2,
+     "pytanie": "Co z tego tematu wykorzystasz w praktyce?"
+    }
+   ]
+  }
+ ]
+}

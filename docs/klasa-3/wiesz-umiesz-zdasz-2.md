@@ -584,3 +584,5 @@ w tabeli zakresu, a nie do tej strony. Ta jest streszczeniem, nie materiałem.
 edukacyjnych](wymagania-i-bhp.md). Wyniki zadań powtórkowych policzono
 programem 19 listopada 2026 r. Termin pracy klasowej zostanie podany
 z tygodniowym wyprzedzeniem.*
+
+Następny temat: [Reprezentacja liczb rzeczywistych w komputerze](reprezentacja-liczb.md).

@@ -665,3 +665,5 @@ a jego uproszczoną wersję z jedną tablicą przesunięć podał w 1980 r. R. N
 Horspool. Zmianę algorytmu w CPythonie opisuje zgłoszenie bpo-41972
 (Python 3.10). Liczby porównań w sekcjach 6 i 7 policzono funkcjami
 ze szkieletu ćwiczeń 27 września 2026 r.*
+
+Poprzedni temat: [Reprezentacja liczb rzeczywistych w komputerze](reprezentacja-liczb.md).

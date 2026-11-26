@@ -38,7 +38,7 @@ wspólnego z ocenami.
 
 | Temat | Godz. | Materiały |
 | --- | :---: | --- |
-| Reprezentacja liczb rzeczywistych w komputerze | 4 | *w przygotowaniu* |
+| **[Reprezentacja liczb rzeczywistych w komputerze](reprezentacja-liczb.md)** | 4 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | Błędy w obliczeniach | 2 | *w przygotowaniu* |
 | Obliczanie wartości wielomianu | 2 | *w przygotowaniu* |
 | Metody obliczeń przybliżonych | 6 | *w przygotowaniu* |
