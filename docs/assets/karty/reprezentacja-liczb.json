@@ -7,40 +7,95 @@
  "zadania": [
   {
    "nr": 1,
-   "tytul": "Ułamki dwójkowe",
-   "poziom": "wymagania konieczne i podstawowe · oceny 2–3",
-   "polecenie": "Ćwiczenie 1, punkty 1–3. Licz na kartce, a w karcie wpisz wynik z krótkim rachunkiem.",
+   "tytul": "Pojęcia",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Sekcje 2–5. Odpowiadaj własnymi słowami, jednym–dwoma zdaniami.",
    "pola": [
     {
      "typ": "tabela",
      "wiersze": [
       [
-       "z1_011",
+       "z1_cecha",
+       "Cecha",
+       ""
+      ],
+      [
+       "z1_mantysa",
+       "Mantysa",
+       ""
+      ],
+      [
+       "z1_znormalizowana",
+       "Postać znormalizowana",
+       ""
+      ],
+      [
+       "z1_pojedyncza",
+       "Liczba pojedynczej precyzji (ile bitów na znak, cechę, mantysę)",
+       ""
+      ],
+      [
+       "z1_podwojna",
+       "Liczba podwójnej precyzji (ile bitów na znak, cechę, mantysę)",
+       ""
+      ],
+      [
+       "z1_nadmiar",
+       "Kod z nadmiarem — co to jest i po co",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z1_stalo",
+     "wiersze": 4,
+     "pytanie": "Czym różni się zapis stałoprzecinkowy od zmiennoprzecinkowego? Podaj po jednym zastosowaniu każdego."
+    },
+    {
+     "typ": "tekst",
+     "id": "z1_skonczone",
+     "wiersze": 3,
+     "pytanie": "Które ułamki właściwe mają skończone rozwinięcie dwójkowe, a które okresowe? Odpowiedz regułą i podaj po jednym przykładzie."
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Ułamki dwójkowe",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 1, punkty 1–3, i ćwiczenie 2. Licz na kartce, w karcie wpisz wynik z krótkim rachunkiem.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z2_011",
        "0,011₂ = (dziesiętnie)",
        ""
       ],
       [
-       "z1_10101",
+       "z2_10101",
        "10,101₂ = (dziesiętnie)",
        ""
       ],
       [
-       "z1_110111",
+       "z2_110111",
        "1101,11₂ = (dziesiętnie)",
        ""
       ],
       [
-       "z1_08125",
+       "z2_08125",
        "0,8125 = (dwójkowo)",
        ""
       ],
       [
-       "z1_5375",
+       "z2_5375",
        "5,375 = (dwójkowo)",
        ""
       ],
       [
-       "z1_03",
+       "z2_03",
        "0,3 = (dwójkowo, z okresem)",
        ""
       ]
@@ -48,37 +103,23 @@
     },
     {
      "typ": "tekst",
-     "id": "z1_skonczone",
+     "id": "z2_ulamki",
      "wiersze": 3,
-     "pytanie": "Które z ułamków 5/32, 3/14, 9/24, 11/64 mają skończone rozwinięcie dwójkowe? Uzasadnij regułą, bez liczenia cyfr."
-    }
-   ]
-  },
-  {
-   "nr": 2,
-   "tytul": "Rozwinięcie dwójkowe programem",
-   "poziom": "wymagania podstawowe · ocena 3",
-   "polecenie": "Ćwiczenie 2 — funkcje dwojkowo, rozwiniecie i skonczone ze szkieletu. Ich testy mają przechodzić.",
-   "pola": [
+     "pytanie": "Które z ułamków 5/32, 3/14, 9/24, 11/64 mają skończone rozwinięcie dwójkowe? Uzasadnij bez liczenia cyfr."
+    },
     {
      "typ": "tekst",
      "id": "z2_kod",
      "wiersze": 16,
      "pytanie": "Wklej swoje funkcje rozwiniecie i skonczone."
-    },
-    {
-     "typ": "tekst",
-     "id": "z2_dlaczego",
-     "wiersze": 3,
-     "pytanie": "Dlaczego rozwinięcie dwójkowe 1/10 musi się kiedyś zacząć powtarzać? Odwołaj się do reszt z dzielenia."
     }
    ]
   },
   {
    "nr": 3,
-   "tytul": "Stałoprzecinkowo, zmiennoprzecinkowo, postać znormalizowana",
-   "poziom": "wymagania podstawowe i rozszerzające · oceny 3–4",
-   "polecenie": "Ćwiczenie 1, punkt 4, i ćwiczenie 3 (funkcja normalizuj).",
+   "tytul": "Postać znormalizowana i działania",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 1, punkty 4–5, i ćwiczenie 3 (funkcja normalizuj). Działania wykonuj w formacie z 4 cyframi mantysy po przecinku.",
    "pola": [
     {
      "typ": "tabela",
@@ -92,20 +133,24 @@
        "z3_0078",
        "0,078125 w postaci znormalizowanej",
        ""
+      ],
+      [
+       "z3_mnozenie",
+       "(1,1 · 2²) · (1,1 · 2¹) — rachunek i wynik",
+       ""
+      ],
+      [
+       "z3_dodawanie",
+       "1,0100 · 2³ + 1,1000 · 2⁻¹ — rachunek i wynik",
+       ""
       ]
      ]
     },
     {
      "typ": "tekst",
-     "id": "z3_stalo",
+     "id": "z3_strata",
      "wiersze": 3,
-     "pytanie": "Podaj jeden przykład, w którym lepszy jest zapis stałoprzecinkowy, i jeden, w którym potrzebny jest zmiennoprzecinkowy. Uzasadnij."
-    },
-    {
-     "typ": "tekst",
-     "id": "z3_dodawanie",
-     "wiersze": 3,
-     "pytanie": "W formacie z 4 cyframi mantysy po przecinku 32 + 1,5 daje 32. Wyjaśnij, na którym kroku dodawania gubi się 1,5."
+     "pytanie": "Ile wyniku przepadło przy dodawaniu i na którym kroku? Dlaczego przy mnożeniu nic nie przepadło?"
     },
     {
      "typ": "tekst",
@@ -119,19 +164,24 @@
    "nr": 4,
    "tytul": "Standard IEEE 754",
    "poziom": "wymagania rozszerzające · ocena 4",
-   "polecenie": "Sekcja 5 i ćwiczenie 4. Zapis −6,75 i 13,25 wyznacz na kartce, potem porównaj z wynikiem funkcji pojedyncza.",
+   "polecenie": "Sekcja 5 i ćwiczenie 4. Zapisy wyznacz na kartce, potem porównaj z wynikiem z konsoli.",
    "pola": [
     {
      "typ": "tabela",
      "wiersze": [
       [
-       "z4_1325",
+       "z4_1325f",
        "13,25 w pojedynczej precyzji: znak | cecha | mantysa",
        ""
       ],
       [
-       "z4_nadmiar",
-       "Cecha −3 zapisana kodem z nadmiarem (8 bitów)",
+       "z4_1325d",
+       "13,25 w podwójnej precyzji: znak | cecha (11 bitów) | szesnastkowo",
+       ""
+      ],
+      [
+       "z4_polowkowa",
+       "Zmienione warunki: −6,75 w połówkowej precyzji (1 | 5 | 10, nadmiar 15) i szesnastkowo",
        ""
       ]
      ]
@@ -146,7 +196,7 @@
      "typ": "tekst",
      "id": "z4_01",
      "wiersze": 4,
-     "pytanie": "pojedyncza(0.1) i bity_struct(0.1) różnią się ostatnim bitem. Która wartość jest bliższa 0,1 i dlaczego? Co robi struct, a czego nie robi twoja funkcja?"
+     "pytanie": "pojedyncza(0.1) i bity_struct(0.1) różnią się ostatnim bitem. Która wartość jest bliższa 0,1 i dlaczego?"
     },
     {
      "typ": "zrzut",
@@ -157,9 +207,9 @@
   },
   {
    "nr": 5,
-   "tytul": "Skończona precyzja w Pythonie",
-   "poziom": "wymagania rozszerzające i dopełniające · oceny 4–5",
-   "polecenie": "Sekcja 6, ćwiczenie 5 (funkcja suma_cen) i ćwiczenie 6. Przewidywania wpisz przed uruchomieniem kodu.",
+   "tytul": "float, Decimal i Fraction",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Sekcja 6 i ćwiczenie 5. Przewidywanie wpisz przed uruchomieniem kodu.",
    "pola": [
     {
      "typ": "tabela",
@@ -173,6 +223,16 @@
        "z5_wynik",
        "Wynik po uruchomieniu",
        ""
+      ],
+      [
+       "z5_float",
+       "2/3 − 1/2 − 1/6 na float — wynik",
+       ""
+      ],
+      [
+       "z5_fraction",
+       "2/3 − 1/2 − 1/6 na Fraction — wynik",
+       ""
       ]
      ]
     },
@@ -180,30 +240,63 @@
      "typ": "tekst",
      "id": "z5_round",
      "wiersze": 3,
-     "pytanie": "Wyjaśnij wynik round(2.675, 2)."
+     "pytanie": "Wyjaśnij wynik round(2.675, 2) i różnicę między wynikami 2/3 − 1/2 − 1/6."
     },
     {
      "typ": "tekst",
      "id": "z5_kod",
      "wiersze": 8,
      "pytanie": "Wklej swoją funkcję suma_cen i wynik testów zadania 7."
-    },
-    {
-     "typ": "tekst",
-     "id": "z5_petla",
-     "wiersze": 4,
-     "pytanie": "Ćwiczenie 6: dlaczego pętla while x != 1 się nie kończy? Podaj wartości x tuż przed 1 i tuż po."
-    },
-    {
-     "typ": "tekst",
-     "id": "z5_poprawki",
-     "wiersze": 8,
-     "pytanie": "Wklej dwie poprawione wersje pętli i napisz, którą wybrałbyś w programie sterującym robotem."
     }
    ]
   },
   {
    "nr": 6,
+   "tytul": "Wpływ typu na wynik i dobór metody",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 6.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z6_petla",
+     "wiersze": 4,
+     "pytanie": "Dlaczego pętla while x != 1 się nie kończy? Podaj wartości x tuż przed 1 i tuż po."
+    },
+    {
+     "typ": "tekst",
+     "id": "z6_poprawki",
+     "wiersze": 8,
+     "pytanie": "Wklej dwie poprawione wersje pętli i napisz, którą wybrałbyś w programie sterującym robotem i dlaczego."
+    },
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z6_bank",
+       "Saldo konta w aplikacji banku — typ i uzasadnienie",
+       ""
+      ],
+      [
+       "z6_gra",
+       "Lot piłki w grze — typ i uzasadnienie",
+       ""
+      ],
+      [
+       "z6_ulamki",
+       "Działania na ułamkach zwykłych — typ i uzasadnienie",
+       ""
+      ],
+      [
+       "z6_kasa",
+       "Kasa fiskalna w sklepiku — typ i uzasadnienie",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 7,
    "tytul": "Samoocena",
    "poziom": "",
    "polecenie": "Krótko i szczerze — to nie jest oceniane na stopień.",

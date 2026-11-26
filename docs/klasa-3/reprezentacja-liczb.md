@@ -458,6 +458,10 @@ dłużej niż 10 sekund okienko przerywa.
     2. Zamień na system dwójkowy: 0,8125, 5,375 i 0,3 (dla 0,3 znajdź okres).
     3. Bez liczenia cyfr: które z ułamków 5/32, 3/14, 9/24, 11/64 mają skończone rozwinięcie dwójkowe?
     4. Zapisz w postaci znormalizowanej 9,5 i 0,078125, podaj ich cechy.
+    5. W formacie z 4 cyframi mantysy po przecinku (jak w sekcji 4) oblicz
+       `(1,1 · 2²) · (1,1 · 2¹)` oraz `1,0100 · 2³ + 1,1000 · 2⁻¹`. Podaj wyniki
+       w postaci znormalizowanej i dziesiętnie, a przy dodawaniu napisz, ile
+       wyniku przepadło.
 
     ??? tip "Podpowiedź 1"
 
@@ -515,9 +519,16 @@ dłużej niż 10 sekund okienko przerywa.
 
 !!! note "Ćwiczenie 4. IEEE 754 od środka (na ocenę wyższą)"
 
-    Uzupełnij `pojedyncza` (zadanie 5)
-    i `z_pojedynczej` (zadanie 6). Potem uruchom w konsoli
-    `print(pojedyncza(0.1))` i `print(bity_struct(0.1))` i porównaj ostatnie bity.
+    1. Na kartce zapisz 13,25 w pojedynczej i w podwójnej precyzji. Podwójna
+       ma cechę na 11 bitach z nadmiarem 1023 i 52 bity mantysy — wynik podaj
+       także szesnastkowo. Sprawdź w konsoli: `struct.pack(">f", 13.25).hex()`
+       i `struct.pack(">d", 13.25).hex()`.
+    2. Uzupełnij `pojedyncza` (zadanie 5) i `z_pojedynczej` (zadanie 6). Potem
+       uruchom w konsoli `print(pojedyncza(0.1))` i `print(bity_struct(0.1))`
+       i porównaj ostatnie bity.
+    3. **Zmienione warunki.** Format połówkowej precyzji ma 16 bitów: znak (1),
+       cecha (5, nadmiar 15) i mantysa (10). Zapisz w nim −6,75 i sprawdź:
+       `struct.pack(">e", -6.75).hex()`.
 
     ??? tip "Podpowiedź 1"
 
@@ -540,6 +551,10 @@ dłużej niż 10 sekund okienko przerywa.
     Uzupełnij `suma_cen` (zadanie 7). Potem w konsoli porównaj z tym, co da
     `float`: dodaj w pętli `for` tysiąc razy `0.01` do zmiennej `suma = 0.0`
     i wypisz wynik.
+
+    Na koniec oblicz `2/3 − 1/2 − 1/6` dwa razy: na liczbach `float`
+    (`2 / 3 - 1 / 2 - 1 / 6`) i na `Fraction`. Który wynik jest prawdziwy
+    i skąd się wziął drugi?
 
     ??? tip "Podpowiedź 1"
 
@@ -571,6 +586,10 @@ dłużej niż 10 sekund okienko przerywa.
        (bez ogonów cyfr), i tak, żeby liczył na `Fraction`.
     3. Który sposób wybrałbyś w programie sterującym robotem, który ma zrobić
        dziesięć kroków po 0,1 m? Uzasadnij.
+    4. Dobierz typ — `float`, `Decimal`, `Fraction` albo `int` w groszach — do
+       czterech programów: saldo konta w aplikacji banku, lot piłki w grze,
+       wynik działań na ułamkach zwykłych w zadaniu z matematyki, kasa fiskalna
+       w sklepiku szkolnym. Każdy wybór uzasadnij jednym zdaniem.
 
     ??? tip "Podpowiedź 1"
 
