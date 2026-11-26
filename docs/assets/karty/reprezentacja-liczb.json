@@ -7,20 +7,203 @@
  "zadania": [
   {
    "nr": 1,
-   "tytul": "Ćwiczenie 1",
-   "poziom": "wymagania podstawowe · ocena 3",
-   "polecenie": "Ćwiczenie 1. Polecenie dla ucznia.",
+   "tytul": "Ułamki dwójkowe",
+   "poziom": "wymagania konieczne i podstawowe · oceny 2–3",
+   "polecenie": "Ćwiczenie 1, punkty 1–3. Licz na kartce, a w karcie wpisz wynik z krótkim rachunkiem.",
    "pola": [
     {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z1_011",
+       "0,011₂ = (dziesiętnie)",
+       ""
+      ],
+      [
+       "z1_10101",
+       "10,101₂ = (dziesiętnie)",
+       ""
+      ],
+      [
+       "z1_110111",
+       "1101,11₂ = (dziesiętnie)",
+       ""
+      ],
+      [
+       "z1_08125",
+       "0,8125 = (dwójkowo)",
+       ""
+      ],
+      [
+       "z1_5375",
+       "5,375 = (dwójkowo)",
+       ""
+      ],
+      [
+       "z1_03",
+       "0,3 = (dwójkowo, z okresem)",
+       ""
+      ]
+     ]
+    },
+    {
      "typ": "tekst",
-     "id": "z1_odpowiedz",
+     "id": "z1_skonczone",
      "wiersze": 3,
-     "pytanie": "Pytanie do ćwiczenia 1."
+     "pytanie": "Które z ułamków 5/32, 3/14, 9/24, 11/64 mają skończone rozwinięcie dwójkowe? Uzasadnij regułą, bez liczenia cyfr."
     }
    ]
   },
   {
    "nr": 2,
+   "tytul": "Rozwinięcie dwójkowe programem",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 2 — funkcje dwojkowo, rozwiniecie i skonczone ze szkieletu. Ich testy mają przechodzić.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z2_kod",
+     "wiersze": 16,
+     "pytanie": "Wklej swoje funkcje rozwiniecie i skonczone."
+    },
+    {
+     "typ": "tekst",
+     "id": "z2_dlaczego",
+     "wiersze": 3,
+     "pytanie": "Dlaczego rozwinięcie dwójkowe 1/10 musi się kiedyś zacząć powtarzać? Odwołaj się do reszt z dzielenia."
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Stałoprzecinkowo, zmiennoprzecinkowo, postać znormalizowana",
+   "poziom": "wymagania podstawowe i rozszerzające · oceny 3–4",
+   "polecenie": "Ćwiczenie 1, punkt 4, i ćwiczenie 3 (funkcja normalizuj).",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z3_95",
+       "9,5 w postaci znormalizowanej (mantysa · 2^cecha)",
+       ""
+      ],
+      [
+       "z3_0078",
+       "0,078125 w postaci znormalizowanej",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_stalo",
+     "wiersze": 3,
+     "pytanie": "Podaj jeden przykład, w którym lepszy jest zapis stałoprzecinkowy, i jeden, w którym potrzebny jest zmiennoprzecinkowy. Uzasadnij."
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_dodawanie",
+     "wiersze": 3,
+     "pytanie": "W formacie z 4 cyframi mantysy po przecinku 32 + 1,5 daje 32. Wyjaśnij, na którym kroku dodawania gubi się 1,5."
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_kod",
+     "wiersze": 10,
+     "pytanie": "Wklej swoją funkcję normalizuj."
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Standard IEEE 754",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Sekcja 5 i ćwiczenie 4. Zapis −6,75 i 13,25 wyznacz na kartce, potem porównaj z wynikiem funkcji pojedyncza.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z4_1325",
+       "13,25 w pojedynczej precyzji: znak | cecha | mantysa",
+       ""
+      ],
+      [
+       "z4_nadmiar",
+       "Cecha −3 zapisana kodem z nadmiarem (8 bitów)",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z4_kod",
+     "wiersze": 16,
+     "pytanie": "Wklej swoje funkcje pojedyncza i z_pojedynczej."
+    },
+    {
+     "typ": "tekst",
+     "id": "z4_01",
+     "wiersze": 4,
+     "pytanie": "pojedyncza(0.1) i bity_struct(0.1) różnią się ostatnim bitem. Która wartość jest bliższa 0,1 i dlaczego? Co robi struct, a czego nie robi twoja funkcja?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z4_zrzut",
+     "opis": "wynik testów zadań 1–6"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "tytul": "Skończona precyzja w Pythonie",
+   "poziom": "wymagania rozszerzające i dopełniające · oceny 4–5",
+   "polecenie": "Sekcja 6, ćwiczenie 5 (funkcja suma_cen) i ćwiczenie 6. Przewidywania wpisz przed uruchomieniem kodu.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z5_przewiduj",
+       "Przewidywanie: wynik print(round(2.675, 2))",
+       ""
+      ],
+      [
+       "z5_wynik",
+       "Wynik po uruchomieniu",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_round",
+     "wiersze": 3,
+     "pytanie": "Wyjaśnij wynik round(2.675, 2)."
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_kod",
+     "wiersze": 8,
+     "pytanie": "Wklej swoją funkcję suma_cen i wynik testów zadania 7."
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_petla",
+     "wiersze": 4,
+     "pytanie": "Ćwiczenie 6: dlaczego pętla while x != 1 się nie kończy? Podaj wartości x tuż przed 1 i tuż po."
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_poprawki",
+     "wiersze": 8,
+     "pytanie": "Wklej dwie poprawione wersje pętli i napisz, którą wybrałbyś w programie sterującym robotem."
+    }
+   ]
+  },
+  {
+   "nr": 6,
    "tytul": "Samoocena",
    "poziom": "",
    "polecenie": "Krótko i szczerze — to nie jest oceniane na stopień.",

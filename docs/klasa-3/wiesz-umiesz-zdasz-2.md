@@ -23,6 +23,21 @@
         | 2 | powtórka: grafy, Dijkstra, wydruk; próba z plikiem startowym | pigułka 4–5, zadania 7–10, quiz, lista kontrolna |
         | 3–4 | praca klasowa | — |
 
+??? rozgrzewka "Na rozgrzewkę — 3 minuty, bez zaglądania"
+
+    Odpowiedz w zeszycie, zanim zaczniesz powtórkę. Odpowiedzi rozwiń
+    dopiero wtedy, gdy wszyscy skończą — nie liczą się do oceny.
+
+    1. **Z poprzedniej lekcji.** Dlaczego przeszukiwanie wszerz (BFS) w grafie z wagami nie musi znaleźć drogi o najmniejszej sumie wag?
+    2. **Sprzed kilku tygodni.** Zapisz w ONP wyrażenie `4 · (2 + 3)`.
+    3. **Z dawniejszych tematów.** Co wypisze `print(7 // 2, 7 % 2)`?
+
+    ??? success "Odpowiedzi"
+
+        1. BFS szuka drogi o najmniejszej **liczbie krawędzi** — wag w ogóle nie bierze pod uwagę. Do sumy wag potrzebny jest algorytm Dijkstry.
+        2. `4 2 3 + *` (wartość 20).
+        3. `3 1` — dzielenie całkowite i reszta z dzielenia.
+
 !!! success "Po tej powtórce potrafisz"
 
     1. zapisać i obliczyć wyrażenie w ONP — na kartce i w programie, na stosie
@@ -228,6 +243,15 @@ Wyrażenie jest **niepoprawne**, gdy przy operatorze na stosie są mniej niż
 dwa elementy albo gdy na końcu nie zostaje dokładnie jeden. Każdy symbol
 przetwarzasz raz, więc obliczanie ma złożoność **O(n)**.
 
+!!! example "Przewiduj"
+
+    Oblicz `5 1 2 + 4 * + 3 -`, zapisując stan stosu po każdym operatorze.
+
+    ??? success "Przewiduj, potem sprawdź wynik"
+
+        `+` → `[5, 3]`, `*` → `[5, 12]`, `+` → `[17]`, `-` → `[14]`.
+        Wartość: **14**, czyli `5 + (1 + 2) · 4 − 3`.
+
 ### 2. Labirynt: nawroty i kolejka
 
 | | Przeszukiwanie z nawrotami | Przeszukiwanie wszerz (BFS) |
@@ -355,9 +379,30 @@ przecinku**. Liczby wyrównują się do prawej, napisy do lewej.
 | `f"{s:<6}"` dla `s = "ONP"` | `ONP···` | do lewej, pole 6 znaków |
 
 Liczba spacji przed liczbą = szerokość pola − liczba znaków liczby (z kropką).
+
+!!! example "Przewiduj"
+
+    Co wypisze `print(f"{3.14159:8.2f}")` i ile spacji stoi przed liczbą?
+
+    ??? success "Przewiduj, potem sprawdź wynik"
+
+        `····3.14` — **4** spacje. Zaokrąglenie do dwóch miejsc daje `3.14`
+        (4 znaki), a pole ma 8 znaków.
 Ten zapis widziałeś przy pomiarze czasu w temacie [o listach](listy.md).
 Czytelne nazwy zmiennych (`odleglosc`, `kolejka`, `skad`) to też część
 czytelnego programu — na pracy kod czyta człowiek.
+
+### Najczęstsze błędy
+
+| Objaw | Przyczyna | Co zrobić |
+| --- | --- | --- |
+| `IndexError: pop from empty list` w obliczaniu ONP | przy operatorze na stosie było mniej niż dwa elementy — wyrażenie jest niepoprawne albo liczby nie trafiają na stos | sprawdzaj `len(stos) < 2` przed zdjęciem; upewnij się, że liczba idzie na stos jako `int` |
+| wynik ONP z odwrotnym znakiem (`8 2 -` daje −6) | argumenty zdjęte w złej kolejności | pierwszy `pop()` to **prawy** argument: `b = stos.pop()`, `a = stos.pop()`, wynik `a - b` |
+| `RecursionError: maximum recursion depth exceeded` | przeszukiwanie z nawrotami w dużym labiryncie albo brak oznaczania odwiedzonych pól | oznaczaj pola przed wywołaniem; w dużym labiryncie użyj BFS z `deque` |
+| `IndexError: pop from an empty deque` | `popleft()` na pustej kolejce — warunek pętli nie sprawdza, czy kolejka ma elementy | pętla `while kolejka:`, a po niej obsłuż przypadek „nie ma drogi” |
+| `AttributeError: 'NoneType' object has no attribute 'nastepny'` | idziesz po liście dalej niż do ostatniego węzła albo lista jest pusta | obsłuż osobno pustą listę; warunek pętli `biezacy.nastepny is not None` |
+| `KeyError: 'B'` przy grafie | krawędź nieskierowana wpisana tylko w jedną stronę | przy wczytywaniu wpisuj `graf[u][v]` **i** `graf[v][u]` (`setdefault`) |
+| `ValueError: not enough values to unpack (expected 3, got 2)` | wiersz pliku ma mniej niż trzy pola — zwykle pusty wiersz na końcu | pomiń puste wiersze: `if not wiersz.strip(): continue` |
 
 ---
 
@@ -483,8 +528,8 @@ pytania daje złudzenie, że się umie.
 [
   {
     "pytanie": "Jaka jest wartość wyrażenia 6 2 3 + * w ONP?",
-    "opcje": ["11", "30", "15", "36"],
-    "poprawna": 1,
+    "opcje": ["11", "15", "36", "30"],
+    "poprawna": 3,
     "wyjasnienie": "Najpierw 2 3 + = 5, potem 6 · 5 = 30. Wynik 15 to (6 + 2 + 3) — tak, jakby operatory działały na wszystkich liczbach naraz."
   },
   {
@@ -495,8 +540,8 @@ pytania daje złudzenie, że się umie.
   },
   {
     "pytanie": "Który zapis jest ONP wyrażenia 2 + 3 · 4?",
-    "opcje": ["2 3 + 4 *", "2 3 4 * +", "+ 2 * 3 4", "2 3 4 + *"],
-    "poprawna": 1,
+    "opcje": ["2 3 + 4 *", "+ 2 * 3 4", "2 3 4 * +", "2 3 4 + *"],
+    "poprawna": 2,
     "wyjasnienie": "Mnożenie ma pierwszeństwo, więc 3 4 * liczy się przed dodaniem. 2 3 + 4 * to (2 + 3) · 4, a + 2 * 3 4 to zapis prefiksowy."
   },
   {
@@ -513,14 +558,14 @@ pytania daje złudzenie, że się umie.
   },
   {
     "pytanie": "W liście jednokierunkowej masz odwołanie tylko do głowy. Ile przejść po nastepny trzeba, żeby odczytać 10. element?",
-    "opcje": ["1", "9", "10", "log₂ 10"],
-    "poprawna": 1,
+    "opcje": ["1", "10", "log₂ 10", "9"],
+    "poprawna": 3,
     "wyjasnienie": "Głowa to 1. element, więc do 10. dochodzisz po 9 przejściach. To jest dostęp sekwencyjny."
   },
   {
     "pytanie": "Plik ma wiersz \"B D 4\". Co powinna z nim zrobić funkcja wczytująca graf nieskierowany?",
-    "opcje": ["graf[\"B\"][\"D\"] = \"4\"", "graf[\"B\"][\"D\"] = 4 i graf[\"D\"][\"B\"] = 4", "graf[\"B\"] = {\"D\": 4}", "graf[\"B\"].append(\"D\")"],
-    "poprawna": 1,
+    "opcje": ["graf[\"B\"][\"D\"] = 4 i graf[\"D\"][\"B\"] = 4", "graf[\"B\"][\"D\"] = \"4\"", "graf[\"B\"] = {\"D\": 4}", "graf[\"B\"].append(\"D\")"],
+    "poprawna": 0,
     "wyjasnienie": "Krawędź nieskierowana idzie w obie strony, a wagę zamienia się na liczbę. Trzecia odpowiedź nadpisuje wszystkich wcześniejszych sąsiadów B."
   },
   {
@@ -528,6 +573,18 @@ pytania daje złudzenie, że się umie.
     "opcje": ["Bo nie da się dodać liczby ujemnej do nieskończoności", "Bo zatwierdzony wierzchołek uznaje się za ostateczny, a ujemna krawędź mogłaby później skrócić drogę do niego", "Bo kopiec nie przyjmuje liczb ujemnych", "Bo graf z ujemnymi wagami musi być skierowany"],
     "poprawna": 1,
     "wyjasnienie": "Cała poprawność Dijkstry opiera się na tym, że dalsze krawędzie mogą drogę tylko wydłużyć. Kopiec przyjmuje liczby ujemne bez problemu."
+  },
+  {
+    "pytanie": "Ile spacji stoi przed liczbą w wyniku f\"{x:6.2f}\" dla x = 3.14159?",
+    "opcje": ["0", "1", "2", "4"],
+    "poprawna": 2,
+    "wyjasnienie": "Po zaokrągleniu do dwóch miejsc liczba to 3.14 — 4 znaki razem z kropką. Pole ma 6 znaków, więc przed liczbą stoją 2 spacje. 4 wyszłoby, gdyby liczyć same cyfry po przecinku jako szerokość."
+  },
+  {
+    "pytanie": "Funkcja obliczająca ONP kończy się błędem IndexError: pop from empty list. Co to mówi o wyrażeniu?",
+    "opcje": ["Zawiera dzielenie przez zero", "Na końcu zostały na stosie dwie liczby", "Wynik jest za duży dla typu int", "Przy którymś operatorze na stosie były mniej niż dwa elementy"],
+    "poprawna": 3,
+    "wyjasnienie": "pop() na pustej liście oznacza, że operator nie miał dwóch argumentów — np. 4 +. Dwie liczby na końcu nie powodują błędu, tylko złą odpowiedź, a int w Pythonie nie ma górnej granicy."
   }
 ]
 </script>
