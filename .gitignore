@@ -8,3 +8,4 @@ __pycache__/
 
 # pliki dostarczane przez aplikacje Claude — nie naleza do repozytorium
 Claude outputs/
+.claude/settings.local.json

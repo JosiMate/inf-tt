@@ -1,0 +1,55 @@
+{
+ "id": "inf-tt-palindromy",
+ "tytul": "Czy to jest palindrom?",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres rozszerzony",
+ "klasa": "1TT",
+ "sufiks": "PAL",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Indeksy i porównania na kartce",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Ćwiczenie 1, punkty 1 i 2.",
+   "pola": [
+    {"typ": "tabela", "wiersze": [
+     ["z1_rotator", "rotator — porównywane pary indeksów", ""],
+     ["z1_rotator_ile", "rotator — liczba porównań", ""],
+     ["z1_kajakarz", "kajakarz — liczba porównań i para, na której funkcja kończy", ""]
+    ]}
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Odwracanie i sprawdzanie",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenia 2 i 3. Testy zadań 1–3 mają przechodzić.",
+   "pola": [
+    {"typ": "tekst", "id": "z2_kod", "wiersze": 14, "pytanie": "Wklej funkcje odwroc, czy_palindrom i oczysc."},
+    {"typ": "tekst", "id": "z2_return", "wiersze": 3, "pytanie": "Dlaczego return True musi stać po pętli, a nie w niej? Podaj napis, dla którego źle ustawione return True da zły wynik."},
+    {"typ": "tekst", "id": "z2_zdania", "wiersze": 3, "pytanie": "Wpisz dwa własne (albo znalezione) zdania-palindromy, które twoja funkcja uznała za palindromy."},
+    {"typ": "zrzut", "id": "z2_zrzut", "opis": "wynik testów zadań 1–3"}
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Palindromy liczbowe",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 1, punkt 3, i ćwiczenie 4.",
+   "pola": [
+    {"typ": "tekst", "id": "z3_1do20", "wiersze": 3, "pytanie": "Liczby od 1 do 20, które są palindromami w systemie dwójkowym, razem z zapisem dwójkowym."},
+    {"typ": "tekst", "id": "z3_kod", "wiersze": 10, "pytanie": "Wklej funkcję czy_palindrom_w_systemie."},
+    {"typ": "tekst", "id": "z3_obie", "wiersze": 3, "pytanie": "Ile liczb od 1 do 1000 jest palindromami jednocześnie w systemie dziesiętnym i dwójkowym? Wypisz je."}
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Najdłuższy palindrom",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 5.",
+   "pola": [
+    {"typ": "tekst", "id": "z4_kod", "wiersze": 16, "pytanie": "Wklej funkcję najdluzszy_palindrom."},
+    {"typ": "tekst", "id": "z4_srodki", "wiersze": 3, "pytanie": "Ile środków sprawdza twoja funkcja dla napisu długości n? Dlaczego środkiem może być też przerwa między znakami?"}
+   ]
+  }
+ ]
+}

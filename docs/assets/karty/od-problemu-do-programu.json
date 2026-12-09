@@ -1,0 +1,56 @@
+{
+ "id": "inf-tt-od-problemu-do-programu",
+ "tytul": "Od problemu do programu",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres rozszerzony",
+ "klasa": "1TT",
+ "sufiks": "OPP",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Specyfikacja i algorytm",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Ćwiczenie 1. Najpierw specyfikacja, potem algorytm, na końcu dane testowe.",
+   "pola": [
+    {"typ": "tabela", "wiersze": [
+     ["z1_dane", "Dane (nazwa, typ, zakres)", ""],
+     ["z1_wynik", "Wynik", ""]
+    ]},
+    {"typ": "tekst", "id": "z1_kroki", "wiersze": 6, "pytanie": "Algorytm ceny biletu zapisany listą kroków."},
+    {"typ": "zrzut", "id": "z1_schemat", "opis": "schemat blokowy algorytmu (zdjęcie rysunku z zeszytu albo rysunek z edytora)"},
+    {"typ": "tekst", "id": "z1_testy", "wiersze": 6, "pytanie": "Co najmniej sześć danych testowych z oczekiwanymi wynikami. Zaznacz, które są brzegowe."}
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Wejście, obliczenie, wyjście",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenia 2 i 3. Komplet testów ma przechodzić.",
+   "pola": [
+    {"typ": "tekst", "id": "z2_kod", "wiersze": 6, "pytanie": "Wklej program z ćwiczenia 2 (sekundy na godziny, minuty i sekundy)."},
+    {"typ": "tekst", "id": "z2_bilet", "wiersze": 8, "pytanie": "Wklej program z ćwiczenia 3 (bilet do kina)."},
+    {"typ": "tekst", "id": "z2_kolejnosc", "wiersze": 3, "pytanie": "Co by się stało, gdyby w ćwiczeniu 3 pierwszy warunek brzmiał wiek <= 17, a dopiero drugi wiek <= 3? Podaj wiek, dla którego program dałby zły wynik."}
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Pętla i tabela śledzenia",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 4 i tabela śledzenia z sekcji 6.",
+   "pola": [
+    {"typ": "tekst", "id": "z3_kod", "wiersze": 7, "pytanie": "Wklej program liczący sumę cyfr."},
+    {"typ": "tekst", "id": "z3_sledzenie", "wiersze": 6, "pytanie": "Tabela śledzenia dla n = 4096: w każdym wierszu numer obrotu, n przed obrotem, dodana cyfra i suma po obrocie."},
+    {"typ": "zrzut", "id": "z3_zrzut", "opis": "wynik testów ćwiczeń 2–4 (✓ Sprawdź)"}
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Minimum i maksimum",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 5.",
+   "pola": [
+    {"typ": "tekst", "id": "z4_kod", "wiersze": 12, "pytanie": "Wklej program wypisujący najmniejszą i największą liczbę."},
+    {"typ": "tekst", "id": "z4_zero", "wiersze": 3, "pytanie": "Dlaczego minimum nie można zacząć od zera? Podaj dane, dla których program z takim początkiem da zły wynik."}
+   ]
+  }
+ ]
+}

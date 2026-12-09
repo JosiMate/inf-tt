@@ -1,0 +1,63 @@
+{
+ "id": "inf-tt-dzialania-w-systemach-liczbowych",
+ "tytul": "Działania na liczbach w systemach innych niż dziesiętny",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres rozszerzony",
+ "klasa": "1TT",
+ "sufiks": "DSL",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Działania pisemne na kartce",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Ćwiczenie 1, punkty 1 i 2. Przy każdym działaniu zapisz sprawdzenie w systemie dziesiętnym.",
+   "pola": [
+    {"typ": "tabela", "wiersze": [
+     ["z1_dod", "10110₂ + 1101₂ = (i sprawdzenie)", ""],
+     ["z1_odj", "11001₂ − 1011₂ =", ""],
+     ["z1_mn", "1101₂ · 110₂ =", ""],
+     ["z1_hex", "A9₁₆ + 5C₁₆ =", ""],
+     ["z1_oct", "765₈ + 37₈ =", ""]
+    ]},
+    {"typ": "zrzut", "id": "z1_zdjecie", "opis": "zdjęcie obliczeń pisemnych z przeniesieniami i pożyczkami"}
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Dodawanie i odejmowanie w kodzie",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenia 2 i 3. Testy zadań 1 i 2 mają przechodzić.",
+   "pola": [
+    {"typ": "tekst", "id": "z2_kod", "wiersze": 22, "pytanie": "Wklej funkcje dodaj i odejmij."},
+    {"typ": "tekst", "id": "z2_przeniesienie", "wiersze": 3, "pytanie": "Po co po pętli w funkcji dodaj sprawdza się przeniesienie? Podaj test, który bez tego nie przejdzie."}
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Mnożenie i przepełnienie",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 1, punkt 3, i ćwiczenie 4.",
+   "pola": [
+    {"typ": "tekst", "id": "z3_kod", "wiersze": 8, "pytanie": "Wklej funkcję pomnoz_dwojkowo."},
+    {"typ": "tekst", "id": "z3_zero", "wiersze": 3, "pytanie": "Dlaczego dopisanie zera z prawej mnoży liczbę dwójkową przez 2?"},
+    {"typ": "tekst", "id": "z3_przepelnienie", "wiersze": 3, "pytanie": "Wynik 11110000₂ + 00100000₂ w 8-bitowym rejestrze — dwójkowo i dziesiętnie. Dlaczego nie 272?"},
+    {"typ": "zrzut", "id": "z3_zrzut", "opis": "wynik testów zadań 1–3"}
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Kod U2",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 1, punkt 4, i ćwiczenie 5.",
+   "pola": [
+    {"typ": "tabela", "wiersze": [
+     ["z4_m100", "−100 w U2 (8 bitów)", ""],
+     ["z4_m37", "−37 w U2 (8 bitów)", ""],
+     ["z4_127", "127 w U2 (8 bitów)", ""],
+     ["z4_10011100", "wartość 10011100 w U2", ""],
+     ["z4_11011011", "wartość 11011011 w U2", ""]
+    ]},
+    {"typ": "tekst", "id": "z4_kod", "wiersze": 14, "pytanie": "Wklej funkcje na_u2 i z_u2 oraz pętlę sprawdzającą wszystkie liczby od −128 do 127."}
+   ]
+  }
+ ]
+}

@@ -50,6 +50,46 @@ otwierasz, klikając nazwę tematu.
     "url": "../klasa-1/deklaracja-stalych-i-zmiennych/#karta"
   },
   {
+    "plik": "od-problemu-do-programu",
+    "tytul": "Klasa 1 · Od problemu do programu",
+    "url": "../klasa-1/od-problemu-do-programu/#karta"
+  },
+  {
+    "plik": "systemy-liczbowe",
+    "tytul": "Klasa 1 · Systemy liczbowe i reprezentacja danych w komputerze",
+    "url": "../klasa-1/systemy-liczbowe/#karta"
+  },
+  {
+    "plik": "zamiana-systemow-liczbowych",
+    "tytul": "Klasa 1 · Algorytmy zamiany reprezentacji liczb między systemami liczbowymi",
+    "url": "../klasa-1/zamiana-systemow-liczbowych/#karta"
+  },
+  {
+    "plik": "palindromy",
+    "tytul": "Klasa 1 · Czy to jest palindrom?",
+    "url": "../klasa-1/palindromy/#karta"
+  },
+  {
+    "plik": "liczby-pierwsze",
+    "tytul": "Klasa 1 · Czy ta liczba jest pierwsza?",
+    "url": "../klasa-1/liczby-pierwsze/#karta"
+  },
+  {
+    "plik": "dzialania-w-systemach-liczbowych",
+    "tytul": "Klasa 1 · Działania na liczbach w systemach innych niż dziesiętny",
+    "url": "../klasa-1/dzialania-w-systemach-liczbowych/#karta"
+  },
+  {
+    "plik": "algorytm-euklidesa",
+    "tytul": "Klasa 1 · Algorytm Euklidesa i działania na ułamkach",
+    "url": "../klasa-1/algorytm-euklidesa/#karta"
+  },
+  {
+    "plik": "szyfr-cezara",
+    "tytul": "Klasa 1 · Szyfr Cezara i inne szyfry podstawieniowe",
+    "url": "../klasa-1/szyfr-cezara/#karta"
+  },
+  {
     "plik": "onp",
     "tytul": "Klasa 3 · Odwrotna notacja polska",
     "url": "../klasa-3/onp/#karta"

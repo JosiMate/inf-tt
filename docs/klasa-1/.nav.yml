@@ -31,3 +31,11 @@ nav:
   - "Konsekwencje zaokrąglania liczb": konsekwencje-zaokraglania-liczb.md
   - "Korespondencja seryjna": korespondencja-seryjna.md
   - "Współdziałanie aplikacji – projekt zespołowy": wspoldzialanie-aplikacji-projekt.md
+  - "Od problemu do programu": od-problemu-do-programu.md
+  - "Systemy liczbowe i reprezentacja danych": systemy-liczbowe.md
+  - "Algorytmy zamiany reprezentacji liczb": zamiana-systemow-liczbowych.md
+  - "Czy to jest palindrom?": palindromy.md
+  - "Czy ta liczba jest pierwsza?": liczby-pierwsze.md
+  - "Działania w systemach innych niż dziesiętny": dzialania-w-systemach-liczbowych.md
+  - "Algorytm Euklidesa i działania na ułamkach": algorytm-euklidesa.md
+  - "Szyfr Cezara i inne szyfry podstawieniowe": szyfr-cezara.md

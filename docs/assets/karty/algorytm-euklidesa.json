@@ -1,0 +1,64 @@
+{
+ "id": "inf-tt-algorytm-euklidesa",
+ "tytul": "Algorytm Euklidesa i działania na ułamkach",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres rozszerzony",
+ "klasa": "1TT",
+ "sufiks": "EUK",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "NWD na kartce",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Ćwiczenie 1, punkty 1 i 2. Przepisz tabele kroków.",
+   "pola": [
+    {"typ": "tekst", "id": "z1_odejmowanie", "wiersze": 5, "pytanie": "NWD(252, 198) wersją z odejmowaniem — kolejne pary (a, b) i liczba kroków."},
+    {"typ": "tekst", "id": "z1_reszta", "wiersze": 4, "pytanie": "NWD(252, 198) wersją z resztą — kolejne pary (a, b) i liczba kroków."},
+    {"typ": "tabela", "wiersze": [
+     ["z1_nww", "NWW(252, 198) i obliczenie", ""]
+    ]}
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Dwie wersje NWD i NWW",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenia 2 i 3. Testy zadań 1 i 2 mają przechodzić.",
+   "pola": [
+    {"typ": "tekst", "id": "z2_kod", "wiersze": 20, "pytanie": "Wklej funkcje nwd_odejmowanie, nwd i nww."},
+    {"typ": "tekst", "id": "z2_porownanie", "wiersze": 3, "pytanie": "Dla której pary z tabeli w sekcji 4 różnica liczby kroków jest największa i dlaczego?"},
+    {"typ": "tabela", "wiersze": [
+     ["z2_autobusy", "Autobusy co 14 i co 21 minut, razem o 7:00 — kiedy znów razem? (z obliczeniem)", ""]
+    ]}
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Kalkulator ułamków",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 1, punkt 3, i ćwiczenie 4.",
+   "pola": [
+    {"typ": "tabela", "wiersze": [
+     ["z3_skroc", "252/198 po skróceniu", ""],
+     ["z3_suma", "1/6 + 3/10 =", ""],
+     ["z3_iloczyn", "9/14 · 7/12 =", ""]
+    ]},
+    {"typ": "tekst", "id": "z3_kod", "wiersze": 16, "pytanie": "Wklej funkcje skroc, dodaj_ulamki i pomnoz_ulamki."},
+    {"typ": "zrzut", "id": "z3_zrzut", "opis": "wynik testów zadań 1–4"}
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Ułamki egipskie",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 1, punkt 4, i ćwiczenie 5.",
+   "pola": [
+    {"typ": "tabela", "wiersze": [
+     ["z4_56", "5/6 jako ułamek egipski", ""],
+     ["z4_37", "3/7 jako ułamek egipski", ""]
+    ]},
+    {"typ": "tekst", "id": "z4_kod", "wiersze": 10, "pytanie": "Wklej funkcję egipski."},
+    {"typ": "tekst", "id": "z4_5_121", "wiersze": 4, "pytanie": "Wynik egipski(5, 121): ile cyfr ma ostatni mianownik? Co to mówi o metodzie zachłannej?"}
+   ]
+  }
+ ]
+}

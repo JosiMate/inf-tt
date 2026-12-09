@@ -1,0 +1,59 @@
+{
+ "id": "inf-tt-szyfr-cezara",
+ "tytul": "Szyfr Cezara i inne szyfry podstawieniowe",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres rozszerzony",
+ "klasa": "1TT",
+ "sufiks": "CEZ",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Szyfry na kartce",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Ćwiczenie 1.",
+   "pola": [
+    {"typ": "tabela", "wiersze": [
+     ["z1_cezar", "SZYFR ZAWIJA SIE, Cezar, klucz 5", ""],
+     ["z1_odszyfruj", "VCLPG UBMQNC odszyfrowane (i klucz)", ""],
+     ["z1_atbasz", "KOT Atbaszem, a potem wynik jeszcze raz Atbaszem", ""],
+     ["z1_alfabet", "Alfabet szyfru z hasłem INFORMATYKA", ""],
+     ["z1_szkola", "SZKOLA zaszyfrowane tym alfabetem", ""]
+    ]}
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Szyfr Cezara w Pythonie",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenia 2 i 3. Testy zadań 1 i 2 mają przechodzić.",
+   "pola": [
+    {"typ": "tekst", "id": "z2_kod", "wiersze": 18, "pytanie": "Wklej funkcje cezar, odszyfruj_cezar i zlam_cezar."},
+    {"typ": "tekst", "id": "z2_modulo", "wiersze": 3, "pytanie": "Po co w funkcji cezar jest % 26? Podaj literę i klucz, dla których bez tego program zgłosi błąd."},
+    {"typ": "tabela", "wiersze": [
+     ["z2_zlamany", "ZNETUREVGN TBGBJR — tekst jawny i klucz", ""]
+    ]}
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Atbasz i szyfr z hasłem",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 4.",
+   "pola": [
+    {"typ": "tekst", "id": "z3_kod", "wiersze": 20, "pytanie": "Wklej funkcje atbash, alfabet_z_hasla i podstaw."},
+    {"typ": "tekst", "id": "z3_atbasz", "wiersze": 3, "pytanie": "Dlaczego Atbasz nie potrzebuje osobnej funkcji do odszyfrowania?"},
+    {"typ": "tekst", "id": "z3_czestosc", "wiersze": 4, "pytanie": "Szyfr z hasłem ma bardzo wiele kluczy. Wyjaśnij, jak mimo to złamać go analizą częstości."},
+    {"typ": "zrzut", "id": "z3_zrzut", "opis": "wynik testów zadań 1–4"}
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Szyfr Vigenère'a",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 5.",
+   "pola": [
+    {"typ": "tekst", "id": "z4_kod", "wiersze": 24, "pytanie": "Wklej funkcję vigenere i swoją funkcję odszyfrowującą."},
+    {"typ": "tekst", "id": "z4_czemu", "wiersze": 4, "pytanie": "Dlaczego zwykła analiza częstości pojedynczych liter nie łamie szyfru Vigenère'a? Co trzeba poznać najpierw?"}
+   ]
+  }
+ ]
+}

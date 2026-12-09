@@ -83,15 +83,15 @@ wspólnego z ocenami.
 
 | Temat | Godz. | Materiały |
 | --- | :---: | --- |
-| Od problemu do programu | 3 | *w przygotowaniu* |
-| Systemy liczbowe i reprezentacja danych w komputerze | 3 | *w przygotowaniu* |
-| Algorytmy zamiany reprezentacji liczb między systemami liczbowymi | 3 | *w przygotowaniu* |
-| Czy to jest palindrom? | 2 | *w przygotowaniu* |
-| Czy ta liczba jest pierwsza? | 3 | *w przygotowaniu* |
-| Działania na liczbach w systemach innych niż dziesiętny | 3 | *w przygotowaniu* |
-| Algorytm Euklidesa i działania na ułamkach | 3 | *w przygotowaniu* |
-| Szyfr Cezara i inne szyfry podstawieniowe | 3 | *w przygotowaniu* |
-| *Wiesz, umiesz, zdasz – podsumowanie działu* | 1 | — |
+| **[Od problemu do programu](od-problemu-do-programu.md)** | 3 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Systemy liczbowe i reprezentacja danych w komputerze](systemy-liczbowe.md)** | 3 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Algorytmy zamiany reprezentacji liczb między systemami liczbowymi](zamiana-systemow-liczbowych.md)** | 3 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Czy to jest palindrom?](palindromy.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Czy ta liczba jest pierwsza?](liczby-pierwsze.md)** | 3 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Działania na liczbach w systemach innych niż dziesiętny](dzialania-w-systemach-liczbowych.md)** | 3 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Algorytm Euklidesa i działania na ułamkach](algorytm-euklidesa.md)** | 3 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Szyfr Cezara i inne szyfry podstawieniowe](szyfr-cezara.md)** | 3 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| *[Wiesz, umiesz, zdasz – podsumowanie działu](wiesz-umiesz-zdasz-6.md)* | 1 | :material-clipboard-text-clock:{ title="Zakres sprawdzianu i powtórka" } zakres i powtórka |
 
 </div>
 

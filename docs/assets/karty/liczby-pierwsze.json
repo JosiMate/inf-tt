@@ -1,0 +1,66 @@
+{
+ "id": "inf-tt-liczby-pierwsze",
+ "tytul": "Czy ta liczba jest pierwsza?",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres rozszerzony",
+ "klasa": "1TT",
+ "sufiks": "LPI",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Liczby pierwsze na kartce",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Ćwiczenie 1, punkty 1 i 2.",
+   "pola": [
+    {"typ": "tekst", "id": "z1_ktore", "wiersze": 4, "pytanie": "Które z liczb 51, 53, 57, 59, 87, 89, 221 są pierwsze? Przy złożonych podaj dzielnik."},
+    {"typ": "tabela", "wiersze": [
+     ["z1_221", "Do jakiej liczby sprawdzamy dzielniki dla 221", ""],
+     ["z1_2027", "Do jakiej liczby sprawdzamy dzielniki dla 2027", ""],
+     ["z1_2027_ile", "Liczba dzieleń funkcji pierwsza dla 2027", ""]
+    ]}
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Test pierwszości",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenia 2 i 3. Testy zadań 1 i 2 mają przechodzić.",
+   "pola": [
+    {"typ": "tekst", "id": "z2_kod", "wiersze": 16, "pytanie": "Wklej funkcje pierwsza_naiwnie i pierwsza."},
+    {"typ": "tekst", "id": "z2_porownaj", "wiersze": 5, "pytanie": "Przepisz wynik porownaj(). Ile razy mniej dzieleń wykonuje druga funkcja dla 1 000 003?"},
+    {"typ": "tekst", "id": "z2_pierwiastek", "wiersze": 4, "pytanie": "Wyjaśnij własnymi słowami, dlaczego wystarczy sprawdzać dzielniki do √n. Użyj przykładu z liczbą 36."}
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Rozkład na czynniki",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 1, punkt 3, i ćwiczenie 4.",
+   "pola": [
+    {"typ": "tabela", "wiersze": [
+     ["z3_84", "84 =", ""],
+     ["z3_2310", "2310 =", ""],
+     ["z3_9999", "9999 =", ""]
+    ]},
+    {"typ": "tekst", "id": "z3_kod", "wiersze": 12, "pytanie": "Wklej funkcję rozklad."},
+    {"typ": "tekst", "id": "z3_zlozone", "wiersze": 3, "pytanie": "Dlaczego w wyniku nie pojawi się liczba złożona, choć pętla sprawdza też d = 4, 6, 9…?"},
+    {"typ": "zrzut", "id": "z3_zrzut", "opis": "wynik testów zadań 1–3"}
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Sito i Goldbach",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 1, punkt 4, oraz ćwiczenia 5 i 6.",
+   "pola": [
+    {"typ": "tekst", "id": "z4_sito50", "wiersze": 4, "pytanie": "Sito dla n = 50: które liczby wykreśla 2, które 3, które 5, które 7? Dlaczego 11 już niczego nie wykreśla?"},
+    {"typ": "tekst", "id": "z4_kod", "wiersze": 16, "pytanie": "Wklej funkcje sito i goldbach."},
+    {"typ": "tabela", "wiersze": [
+     ["z4_100", "Liczb pierwszych mniejszych od 100", ""],
+     ["z4_1000", "Liczb pierwszych mniejszych od 1000", ""],
+     ["z4_mln", "Liczb pierwszych mniejszych od 1 000 000", ""],
+     ["z4_goldbach", "Czy hipoteza Goldbacha zachodzi dla liczb parzystych od 4 do 10 000? Jak to sprawdziłeś?", ""]
+    ]}
+   ]
+  }
+ ]
+}

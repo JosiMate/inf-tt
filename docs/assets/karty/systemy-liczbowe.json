@@ -1,0 +1,74 @@
+{
+ "id": "inf-tt-systemy-liczbowe",
+ "tytul": "Systemy liczbowe i reprezentacja danych w komputerze",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres rozszerzony",
+ "klasa": "1TT",
+ "sufiks": "SYS",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Wagi pozycji",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Ćwiczenie 1, punkty 1 i 4. Przy każdej zamianie zapisz sumę wag, nie sam wynik.",
+   "pola": [
+    {"typ": "tabela", "wiersze": [
+     ["z1_101101", "101101₂ = (suma wag) =", ""],
+     ["z1_11111111", "11111111₂ =", ""],
+     ["z1_777", "777₈ =", ""],
+     ["z1_2a", "2A₁₆ =", ""],
+     ["z1_ffff", "FFFF₁₆ =", ""],
+     ["z1_10bitow", "Liczba wartości na 10 bitach", ""],
+     ["z1_12bitow", "Największa liczba naturalna na 12 bitach", ""]
+    ]}
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Grupowanie bitów",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 1, punkty 2 i 3, oraz ćwiczenie 2.",
+   "pola": [
+    {"typ": "tabela", "wiersze": [
+     ["z2_11010110", "11010110₂ → szesnastkowo", ""],
+     ["z2_1011111", "1011111₂ → szesnastkowo", ""],
+     ["z2_100000000", "100000000₂ → szesnastkowo", ""],
+     ["z2_c3", "C3₁₆ → dwójkowo", ""],
+     ["z2_7f", "7F₁₆ → dwójkowo", ""]
+    ]},
+    {"typ": "tekst", "id": "z2_kod", "wiersze": 3, "pytanie": "Wklej program z ćwiczenia 2."},
+    {"typ": "tekst", "id": "z2_czemu", "wiersze": 3, "pytanie": "Dlaczego przy zamianie na szesnastkowy bity grupuje się po cztery, a na ósemkowy — po trzy?"}
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Obraz w pamięci",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 3.",
+   "pola": [
+    {"typ": "tekst", "id": "z3_kod", "wiersze": 5, "pytanie": "Wklej program z ćwiczenia 3."},
+    {"typ": "tekst", "id": "z3_4k", "wiersze": 3, "pytanie": "Ile bajtów zajmuje bez kompresji obraz 3840 × 2160 w kolorze 24-bitowym? Ile to mniej więcej MiB? Pokaż obliczenie."}
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Tekst w UTF-8",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenie 4.",
+   "pola": [
+    {"typ": "tekst", "id": "z4_kod", "wiersze": 7, "pytanie": "Wklej program z ćwiczenia 4."},
+    {"typ": "tekst", "id": "z4_26", "wiersze": 3, "pytanie": "Skąd 26 bajtów w napisie „zażółć gęślą jaźń”? Policz, ile znaków zajmuje 1 bajt, a ile 2."},
+    {"typ": "zrzut", "id": "z4_zrzut", "opis": "wynik testów ćwiczeń 2–4 (✓ Sprawdź)"}
+   ]
+  },
+  {
+   "nr": 5,
+   "tytul": "Kolory RGB",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 5.",
+   "pola": [
+    {"typ": "tekst", "id": "z5_kod", "wiersze": 6, "pytanie": "Wklej program z ćwiczenia 5."},
+    {"typ": "tekst", "id": "z5_odwrotnie", "wiersze": 4, "pytanie": "Jak jednym wywołaniem format() zapisać trzy składowe r, g, b z powrotem w postaci #RRGGBB? Podaj kod i sprawdź go dla 30, 144, 255."}
+   ]
+  }
+ ]
+}
