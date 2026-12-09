@@ -282,6 +282,42 @@ je wykonać. Pełne zasady opisuje strona [wymagań edukacyjnych](wymagania-i-bh
 
     **Oddajesz:** plik arkusza z danymi, szablon dokumentu oraz wygenerowane próbki raportów PDF
 
+??? example "Dział VI. Algorytmika i programowanie w języku Python — 3 zadania do wyboru"
+
+    **A. Liczby pierwsze, których nie sprawdzisz dzieleniem**
+
+    *Do wykonania po temacie „Czy ta liczba jest pierwsza?”.*
+
+    Test z dzielnikami do √n przestaje wystarczać dla liczb rzędu 10¹⁸. Napisz własną funkcję **szybkiego potęgowania modulo** (a^k mod n, bez wbudowanego `pow` z trzema argumentami), a na niej **test Fermata**. Pokaż, że liczba 561 go oszukuje, i znajdź programem wszystkie takie liczby złożone do 100 000 (liczby Carmichaela).
+
+    Na podstawie źródeł opracuj **test Millera–Rabina**. Wyniki obu testów porównaj z sitem Eratostenesa dla wszystkich liczb do 10⁶, a potem zmierz czas testu do √n i testu Millera–Rabina dla liczb około 10⁸, 10¹², 10¹⁶ i 10¹⁸. Oszacuj złożoność obu metod i wyjaśnij, dlaczego test, który może się mylić, bywa w praktyce lepszy od pewnego.
+
+    **Oddajesz:** plik .py z potęgowaniem i oboma testami, listę znalezionych liczb Carmichaela, tabelę czasów i wnioski o złożoności
+
+    ---
+
+    **B. Mnożenie wielkich liczb: pisemne kontra Karatsuba**
+
+    *Do wykonania po temacie „Działania na liczbach w systemach innych niż dziesiętny”.*
+
+    Liczby trzymaj jako napisy cyfr w systemie o podstawie p (2 ≤ p ≤ 16, podstawa jest parametrem funkcji). Napisz dodawanie, odejmowanie i **mnożenie pisemne** takich liczb, a potem — samodzielnie, na podstawie źródeł — **algorytm Karatsuby**, który mnoży, dzieląc liczby na połowy i wykonując trzy mnożenia zamiast czterech.
+
+    Każdy wynik sprawdź z wbudowanym typem int (`int(napis, p)`). Dla liczb o 100, 200, 400, 800 i 1600 cyfrach policz, ile mnożeń pojedynczych cyfr wykonuje każda metoda, i porównaj to z przewidywaniem: n² dla mnożenia pisemnego i około n^1,585 dla Karatsuby. Ustal doświadczalnie, od jakiej długości Karatsuba jest szybsza w czasie, i wyjaśnij, skąd ten próg.
+
+    **Oddajesz:** plik .py z funkcjami i testami zgodności z int, tabelę liczby mnożeń i czasów oraz wnioski
+
+    ---
+
+    **C. Złam szyfr Vigenère'a bez znajomości klucza**
+
+    *Do wykonania po temacie „Szyfr Cezara i inne szyfry podstawieniowe”.*
+
+    Pobierz z serwisu Wolne Lektury polski tekst o długości co najmniej 5000 liter, zaszyfruj go szyfrem Vigenère'a z kluczem o długości od 5 do 10 liter i zapisz szyfrogram do pliku. Zdecyduj i uzasadnij, jak potraktujesz polskie znaki, spacje i interpunkcję.
+
+    Napisz program, który **bez klucza** odczyta tekst jawny: długość klucza ustali testem Kasiskiego albo indeksem koincydencji, a każdą literę klucza — analizą częstości liter, tak jak przy łamaniu szyfru Cezara. Oba testy opracuj na podstawie źródeł. Sprawdź, od jakiej długości szyfrogramu metoda przestaje działać, i oszacuj liczbę operacji programu w zależności od długości tekstu.
+
+    **Oddajesz:** plik .py szyfrujący i łamiący, plik z szyfrogramem, źródło tekstu oraz opis prób z wnioskami
+
 <!-- zadania6:end -->
 ---
 
