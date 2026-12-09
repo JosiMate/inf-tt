@@ -40,10 +40,10 @@ wspólnego z ocenami.
 | --- | :---: | --- |
 | **[Reprezentacja liczb rzeczywistych w komputerze](reprezentacja-liczb.md)** | 4 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
 | **[Błędy w obliczeniach](bledy-w-obliczeniach.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
-| Obliczanie wartości wielomianu | 2 | *w przygotowaniu* |
-| Metody obliczeń przybliżonych | 6 | *w przygotowaniu* |
-| Fraktale | 6 | *w przygotowaniu* |
-| *Wiesz, umiesz, zdasz* | 2 | — |
+| **[Obliczanie wartości wielomianu](wartosc-wielomianu.md)** | 2 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Metody obliczeń przybliżonych](metody-przyblizone.md)** | 6 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| **[Fraktale](fraktale.md)** | 6 | :material-check-circle:{ title="Materiał gotowy" } gotowe |
+| *[Wiesz, umiesz, zdasz](wiesz-umiesz-zdasz-3.md)* | 2 | :material-clipboard-text-clock:{ title="Zakres sprawdzianu i powtórka" } zakres i powtórka |
 
 ### Dział IV. Zaawansowane algorytmy i techniki programistyczne
 

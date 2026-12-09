@@ -123,6 +123,21 @@ otwierasz, klikając nazwę tematu.
     "plik": "bledy-w-obliczeniach",
     "tytul": "Klasa 3 · Błędy w obliczeniach",
     "url": "../klasa-3/bledy-w-obliczeniach/#karta"
+  },
+  {
+    "plik": "wartosc-wielomianu",
+    "tytul": "Klasa 3 · Obliczanie wartości wielomianu",
+    "url": "../klasa-3/wartosc-wielomianu/#karta"
+  },
+  {
+    "plik": "metody-przyblizone",
+    "tytul": "Klasa 3 · Metody obliczeń przybliżonych",
+    "url": "../klasa-3/metody-przyblizone/#karta"
+  },
+  {
+    "plik": "fraktale",
+    "tytul": "Klasa 3 · Fraktale",
+    "url": "../klasa-3/fraktale/#karta"
   }
 ]
 </script>

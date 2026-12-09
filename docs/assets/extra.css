@@ -698,6 +698,21 @@
 .pyk-wynik .pyk-blad { color: #ff8a80; }
 .pyk-wynik .pyk-info { color: #9e9e9e; font-style: italic; }
 .pyk-wynik .pyk-rada { color: #ffd54f; }
+/* Rysunek żółwia (turtle): kolor i tło płótna czyta skrypt — to domyślne
+   pióro i tło rysunku, więc w trybie ciemnym rysunek jest jasny na ciemnym. */
+.pyk-rysunek { border-top: 1px solid var(--md-default-fg-color--lightest); }
+.pyk-rysunek[hidden] { display: none !important; }
+.pyk-rysunek canvas { display: block; max-width: 100%;
+                      color: var(--md-default-fg-color); background: var(--md-default-bg-color); }
+.pyk-rysunek-pasek { display: flex; align-items: center; gap: .5em; padding: .3em .5em;
+                     font-size: .64rem; color: var(--md-default-fg-color--light);
+                     background: var(--md-default-fg-color--lightest); }
+.pyk-rysunek-uwaga { flex: 1; }
+.pyk-rysunek-pasek button {
+  font: inherit; font-weight: 600; cursor: pointer; padding: .2em .7em; border-radius: .25rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  background: var(--md-default-bg-color); color: var(--md-default-fg-color);
+}
 .pyk-testy { padding: .5em .9em .7em; font-size: .74rem; background: var(--md-default-bg-color); }
 .pyk-testy ul { margin: .3em 0 0; padding-left: 1.1em; }
 .pyk-testy p { margin: 0; }

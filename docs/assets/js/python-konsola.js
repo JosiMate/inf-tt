@@ -37,6 +37,10 @@
  *   data-nazwa="zadanie.py"           przycisk „Zapisz .py” z tą nazwą
  *                                     (przy data-plik jest zawsze).
  *
+ * Rysowanie: `import turtle` daje własny moduł z python-worker.mjs (podzbiór
+ * API stdlib). Po zakończeniu programu rysunek pojawia się pod wynikiem
+ * na <canvas> z przyciskiem „Zapisz PNG”; turtle.liczba_odcinkow() — do testów.
+ *
  * Python działa w przeglądarce (Pyodide, w osobnym wątku). Nic nie jest
  * wysyłane na serwer. Interpreter (ok. 13 MB, w assets/pyodide/) pobiera się
  * dopiero przy pierwszym kliknięciu „Uruchom” i zostaje w pamięci podręcznej
@@ -74,6 +78,7 @@
           const z = this.zadania.get(data.id);
           if (!z) return;
           if (data.typ === "out" || data.typ === "err") z.wypisz(data.tekst, data.typ);
+          if (data.typ === "rysunek" && z.rysuj) z.rysuj(data.dane);
           if (data.typ === "koniec") { this.zadania.delete(data.id); z.koniec(data); }
         };
         w.onerror = (e) => blad(new Error(e.message || "nie udało się uruchomić wątku Pythona"));
@@ -92,17 +97,17 @@
       this.zadania.clear();
     },
 
-    async uruchom(kod, wejscie, echo, wypisz, dopisek) {
+    async uruchom(kod, wejscie, echo, wypisz, dopisek, rysuj) {
       await this.uruchomWatek();
       return new Promise((koniec) => {
         const id = this.nastepneId++;
         let licznik = null;
         this.zadania.set(id, {
-          wypisz,
+          wypisz, rysuj,
           koniec: (w) => { clearTimeout(licznik); koniec(w); },
         });
         licznik = setTimeout(() => this.zatrzymaj("czas"), LIMIT_S * 1000);
-        this.worker.postMessage({ id, kod, wejscie, echo, dopisek });
+        this.worker.postMessage({ id, kod, wejscie, echo, dopisek, rysunek: !!rysuj });
       });
     },
   };
@@ -209,6 +214,88 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
+  /* ───────────────────────── rysunek żółwia (turtle) ───────────────────────── */
+  /* Wątek odsyła odcinki, wypełnienia i kropki we współrzędnych żółwia
+     (oś y w górę). Rysunek skalujemy do szerokości konsoli według jego obrysu;
+     grubość pióra i średnica kropki zostają w pikselach, jak w prawdziwym turtle.
+     Kolor domyślny i tło biorą się z motywu strony (z CSS płótna), więc po
+     przełączeniu trybu ciemnego rysunek trzeba narysować od nowa. */
+  const MAKS_WYS = 420, MARGINES = 12, MAKS_POWIEKSZENIE = 4;
+  const plotna = new Set();
+
+  function narysuj(canvas, d) {
+    const styl = getComputedStyle(canvas);
+    const pioro = styl.color || "#000";
+    const kolor = (k) => (k < 0 ? pioro : d.kolory[k]);
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    const obejmij = (x, y) => {
+      if (x < x0) x0 = x; if (x > x1) x1 = x;
+      if (y < y0) y0 = y; if (y > y1) y1 = y;
+    };
+    let dodatek = 0;
+    for (const o of d.odcinki) { obejmij(o[0], o[1]); obejmij(o[2], o[3]); dodatek = Math.max(dodatek, o[5] / 2); }
+    for (const [obrys] of d.wielokaty) for (let i = 0; i < obrys.length; i += 2) obejmij(obrys[i], obrys[i + 1]);
+    for (const p of d.punkty) { obejmij(p[0], p[1]); dodatek = Math.max(dodatek, p[2] / 2); }
+    const m = MARGINES + Math.min(dodatek, 40);
+
+    const szer = Math.max(160, canvas.parentElement.clientWidth);
+    const W = x1 - x0, H = y1 - y0;
+    const skala = Math.min(MAKS_POWIEKSZENIE,
+      W > 0 ? (szer - 2 * m) / W : Infinity, H > 0 ? (MAKS_WYS - 2 * m) / H : Infinity);
+    const s = Number.isFinite(skala) ? skala : 1;
+    const wys = Math.round(H * s + 2 * m);
+    const ox = (szer - W * s) / 2 - x0 * s, oy = m + y1 * s;
+    const X = (x) => ox + x * s, Y = (y) => oy - y * s;
+
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width = Math.round(szer * dpr); canvas.height = Math.round(wys * dpr);
+    canvas.style.width = szer + "px"; canvas.style.height = wys + "px";
+    const c = canvas.getContext("2d");
+    c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    c.fillStyle = d.tlo || styl.backgroundColor || "#fff";
+    c.fillRect(0, 0, szer, wys);
+
+    for (const [obrys, k] of d.wielokaty) {
+      c.beginPath();
+      for (let i = 0; i < obrys.length; i += 2) c.lineTo(X(obrys[i]), Y(obrys[i + 1]));
+      c.closePath(); c.fillStyle = kolor(k); c.fill();
+    }
+    /* Kolejne odcinki tym samym piórem łączymy w jedną ścieżkę — tysiące
+       osobnych stroke() byłyby wyraźnie wolniejsze. */
+    c.lineCap = "round"; c.lineJoin = "round";
+    let klucz = "";
+    c.beginPath();
+    for (const [ax, ay, bx, by, k, g] of d.odcinki) {
+      const nowy = k + "/" + g;
+      if (nowy !== klucz) {
+        c.stroke(); c.beginPath();
+        c.strokeStyle = kolor(k); c.lineWidth = Math.max(1, g); klucz = nowy;
+      }
+      c.moveTo(X(ax), Y(ay)); c.lineTo(X(bx), Y(by));
+    }
+    c.stroke();
+    for (const [x, y, r, k] of d.punkty) {
+      c.beginPath(); c.arc(X(x), Y(y), Math.max(0.5, r / 2), 0, 2 * Math.PI);
+      c.fillStyle = kolor(k); c.fill();
+    }
+  }
+
+  function przerysujWszystkie() {
+    for (const p of plotna) {
+      if (!p.canvas.isConnected) plotna.delete(p);
+      else if (!p.canvas.closest("[hidden]")) narysuj(p.canvas, p.dane);
+    }
+  }
+  /* Przełącznik motywu w Material zmienia atrybut na <body>; <body> zostaje
+     to samo także po przejściu z menu (navigation.instant). */
+  if (document.body) new MutationObserver(przerysujWszystkie)
+    .observe(document.body, { attributes: true, attributeFilter: ["data-md-color-scheme"] });
+  let rozmiarTimer = null;
+  window.addEventListener("resize", () => {
+    clearTimeout(rozmiarTimer);
+    rozmiarTimer = setTimeout(przerysujWszystkie, 150);
+  });
+
   /* ───────────────────────── widżet ───────────────────────── */
   function zbuduj(host, nr) {
     /* Kod bierzemy z bloku kodu stojącego tuż nad znacznikiem konsoli
@@ -262,6 +349,11 @@
       ${pokazWejscie ? `<label class="pyk-wejscie-et">Dane wejściowe — każdy wiersz to odpowiedź na kolejne <code>input()</code>
         <textarea class="pyk-wejscie" rows="2" spellcheck="false"></textarea></label>` : ""}
       <pre class="pyk-wynik" aria-live="polite" hidden></pre>
+      <div class="pyk-rysunek" hidden>
+        <canvas role="img" aria-label="Rysunek żółwia (turtle)"></canvas>
+        <div class="pyk-rysunek-pasek"><span class="pyk-rysunek-uwaga"></span>
+          <button type="button" class="pyk-png">⤓ Zapisz PNG</button></div>
+      </div>
       <div class="pyk-testy" hidden></div>
       <p class="pyk-uwaga" hidden></p>`;
 
@@ -276,6 +368,30 @@
     const bPrzywroc = host.querySelector(".pyk-przywroc");
 
     const bZapisz = host.querySelector(".pyk-zapisz");
+    const rysunek = host.querySelector(".pyk-rysunek");
+    const plotno = { canvas: rysunek.querySelector("canvas"), dane: null };
+    const uwagaRysunku = rysunek.querySelector(".pyk-rysunek-uwaga");
+    let narysowano = false;
+    const schowajRysunek = () => { rysunek.hidden = true; narysowano = false; plotna.delete(plotno); };
+    const pokazRysunek = (dane) => {
+      narysowano = true;
+      plotno.dane = dane;
+      rysunek.hidden = false;
+      uwagaRysunku.textContent = dane.wszystkich > dane.limit
+        ? `Narysowano pierwsze ${dane.limit.toLocaleString("pl-PL")} z ${dane.wszystkich.toLocaleString("pl-PL")} elementów — zmniejsz stopień.` : "";
+      narysuj(plotno.canvas, dane);
+      plotna.add(plotno);
+    };
+    rysunek.querySelector(".pyk-png").addEventListener("click", () => {
+      plotno.canvas.toBlob((b) => {
+        if (!b) return;
+        const url = URL.createObjectURL(b);
+        const a = Object.assign(document.createElement("a"), {
+          href: url, download: (nazwaPliku ? nazwaPliku.replace(/\.py$/, "") : "rysunek") + ".png" });
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      });
+    });
     const PRZYWROC = plik ? "„↺ Szkielet” wczytuje szkielet od nowa." : "„↺ Przykład” przywraca kod z materiału.";
 
     kod.value = zapisany != null ? zapisany : przyklad;
@@ -319,7 +435,7 @@
     bPrzywroc.addEventListener("click", () => {
       kod.value = przyklad; pisz(klucz, null); pokazUwage(); dopasuj();
       if (wejscie) wejscie.value = wejscieDomyslne.replace(/\\n/g, "\n");
-      wynik.hidden = true; wynikTestow.hidden = true;
+      wynik.hidden = true; wynikTestow.hidden = true; schowajRysunek();
     });
 
     let trwa = false;
@@ -342,7 +458,7 @@
     async function uruchom() {
       if (trwa) return;
       stan(true);
-      wynik.hidden = false; wynikTestow.hidden = true;
+      wynik.hidden = false; wynikTestow.hidden = true; schowajRysunek();
       wynik.textContent = "";
       if (!silnik.gotowy) dopisz("Uruchamiam Pythona — za pierwszym razem trwa to kilka sekund…\n", "pyk-info");
       let odp;
@@ -350,7 +466,7 @@
         await silnik.uruchomWatek();
         if (wynik.firstChild && wynik.firstChild.className === "pyk-info") wynik.textContent = "";
         odp = await silnik.uruchom(kod.value, wejscie ? wejscie.value : "", true,
-          (t, typ) => dopisz(t, typ === "err" ? "pyk-blad" : ""));
+          (t, typ) => dopisz(t, typ === "err" ? "pyk-blad" : ""), undefined, pokazRysunek);
       } catch (e) {
         wynik.textContent = "";
         dopisz("Nie udało się uruchomić Pythona w tej przeglądarce (" + e.message + ").\n" +
@@ -372,6 +488,8 @@
         dopisz(odp.blad + "\n", "pyk-blad");
         const rada = podpowiedz(odp.rodzaj, String(odp.blad || "").trim().split("\n").pop());
         if (rada) dopisz("💡 " + rada + "\n", "pyk-rada");
+      } else if (!wynik.textContent && narysowano) {
+        wynik.hidden = true;
       } else if (!wynik.textContent) {
         dopisz("(program zakończył się i niczego nie wypisał — w pliku wynik trzeba wypisać przez print())\n", "pyk-info");
       }
@@ -383,7 +501,7 @@
       bSprawdz.addEventListener("click", async () => {
         if (trwa) return;
         stan(true);
-        wynik.hidden = true;
+        wynik.hidden = true; schowajRysunek();
         wynikTestow.hidden = false;
         wynikTestow.innerHTML = '<p class="pyk-info">Sprawdzam…</p>';
         const wiersze = [];

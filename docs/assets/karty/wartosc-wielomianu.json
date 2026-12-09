@@ -1,0 +1,176 @@
+{
+ "id": "inf-tt-wartosc-wielomianu",
+ "tytul": "Obliczanie wartości wielomianu",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres rozszerzony · klasa 3",
+ "klasa": "3TT",
+ "sufiks": "WIELOMIAN",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Pojęcia",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Sekcje 1 i 3 strony oraz ćwiczenie 1, punkty 1 i 2. Odpowiadaj własnymi słowami.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z1_horner",
+     "wiersze": 4,
+     "pytanie": "Na czym polega schemat Hornera? Napisz, co robisz z każdym kolejnym współczynnikiem."
+    },
+    {
+     "typ": "tekst",
+     "id": "z1_postac_zagniezdzona",
+     "wiersze": 2,
+     "pytanie": "Zapisz x⁴ − 3x² + x + 5 w postaci zagnieżdżonej (pamiętaj o brakującej potędze)."
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Tabelka Hornera",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 1, punkty 3–5. Obliczenia rób na kartce.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z2_tabela",
+       "Kolejne wartości tabelki Hornera dla x⁴ − 3x² + x + 5 i x = 2 (wpisz po przecinku)",
+       ""
+      ],
+      [
+       "z2_wynik",
+       "W(2) i sprawdzenie przez podstawienie",
+       ""
+      ],
+      [
+       "z2_szesnastkowy",
+       "3A₁₆ jako wielomian w x = 16: współczynniki i wartość dziesiętna",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Naiwnie czy Hornerem",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenia 2 i 3 oraz sekcja 4 strony. Komplet testów zadań 1–3 ma przechodzić.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z3_mnozenia_naiwnie",
+       "Liczba mnożeń algorytmem naiwnym: stopień 10 i stopień 100",
+       ""
+      ],
+      [
+       "z3_mnozenia_horner",
+       "Liczba mnożeń schematem Hornera: stopień 10 i stopień 100",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_kod",
+     "wiersze": 12,
+     "pytanie": "Wklej swoje funkcje wartosc_naiwnie i horner."
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_wniosek",
+     "wiersze": 4,
+     "pytanie": "Ile razy mniej mnożeń potrzebuje schemat Hornera dla stopnia 1000? Jak rośnie koszt obu algorytmów wraz ze stopniem?"
+    },
+    {
+     "typ": "zrzut",
+     "id": "z3_zrzut",
+     "opis": "wynik testów zadań 1–3"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Systemy i potęgowanie",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenia 4 i 5 oraz sekcje 5 i 6 strony. Komplet testów zadań 1–5 ma przechodzić.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z4_system",
+       "na_dziesietny(\"1A3\", 16): wynik i liczba mnożeń",
+       ""
+      ],
+      [
+       "z4_potega",
+       "potega(3, 13): wynik i liczba mnożeń; ile mnożeń zajęłaby metoda wprost",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z4_kod",
+     "wiersze": 12,
+     "pytanie": "Wklej swoje funkcje na_dziesietny i potega."
+    },
+    {
+     "typ": "zrzut",
+     "id": "z4_zrzut",
+     "opis": "wynik testów zadań 1–5"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "tytul": "Dzielenie przez (x − c)",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenie 6 i sekcja 7 strony. Komplet testów wszystkich zadań ma przechodzić.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z5_iloraz",
+       "Iloraz i reszta z dzielenia x³ − 6x² + 11x − 6 przez (x − 4)",
+       ""
+      ],
+      [
+       "z5_czy_pierwiastek",
+       "Czy 2 i czy 4 są pierwiastkami tego wielomianu? Uzasadnij resztą",
+       ""
+      ],
+      [
+       "z5_rozklad",
+       "Rozkład x³ − 7x + 6 na czynniki liniowe",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_kod",
+     "wiersze": 8,
+     "pytanie": "Wklej swoją funkcję podziel."
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_wybor",
+     "wiersze": 6,
+     "pytanie": "Dobierz metodę i uzasadnij wybór: (a) wartość wielomianu stopnia 500 w jednym punkcie, (b) sprawdzenie, czy 5 jest pierwiastkiem, (c) 7²⁰⁰, (d) liczba z zapisu szesnastkowego na dziesiętną."
+    },
+    {
+     "typ": "zrzut",
+     "id": "z5_zrzut",
+     "opis": "wynik testów wszystkich zadań (31 z 31)"
+    }
+   ]
+  }
+ ]
+}

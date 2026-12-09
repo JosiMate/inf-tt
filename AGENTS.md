@@ -304,6 +304,30 @@ print("Cześć,", imie)
 - w ramce (np. w ćwiczeniu) znacznik jest wcięty 4 spacjami jak reszta treści;
 - program działający dłużej niż 10 s jest przerywany.
 
+**Rysowanie (`turtle`).** Prawdziwy `turtle` potrzebuje okna tkinter, którego
+w przeglądarce nie ma, więc `import turtle` daje własny moduł konsoli
+(w `python-worker.mjs`, stała `TURTLE`). Rysunek pojawia się pod wynikiem
+**po zakończeniu** programu (bez animacji), z przyciskiem „⤓ Zapisz PNG”;
+jest skalowany do szerokości konsoli, domyślne pióro i tło biorą kolory
+z motywu (w trybie ciemnym jasne linie). Ten sam kod działa w Thonnym/IDLE.
+
+- działa: `forward/fd`, `back/bk`, `left/lt`, `right/rt`, `goto/setpos`,
+  `setx`, `sety`, `setheading/seth`, `home`, `circle`, `penup/pu`,
+  `pendown/pd`, `pensize/width`, `pencolor`, `fillcolor`, `color`,
+  `begin_fill`/`end_fill`, `dot`, `position/pos`, `xcor`, `ycor`, `heading`,
+  `distance`, `towards`, klasa `Turtle`, `Screen()` z `bgcolor` i `colormode`;
+  `speed`, `hideturtle`, `tracer`, `done`, `mainloop`, `exitonclick` nic nie robią;
+- nie ma m.in. `write`, `stamp`, `clear`, `reset`, `undo`, zdarzeń (`onkey`,
+  `onclick`) — wywołanie kończy się `AttributeError` z radą, by uruchomić program w Thonnym;
+- `turtle.liczba_odcinkow()` — liczba **różnych** narysowanych odcinków
+  (powrót `back()` po tej samej linii się nie liczy; drzewo binarne stopnia 4
+  → 15, krzywa Kocha stopnia 3 → 64). Tej funkcji nie ma w stdlib — używaj jej
+  tylko w polu `kod` testu, nie w szkielecie;
+- rysunek ma najwyżej 50 000 elementów (dalsze są pomijane z komunikatem);
+  „✓ Sprawdź” rysunku nie pokazuje;
+- zmierzone (Node, Pyodide 314.0.7): krzywa Kocha stopnia 5 dla trzech boków
+  (3072 odcinki) — ok. 0,1 s, 60 000 odcinków — ok. 0,7 s.
+
 **Testy do ćwiczenia** (przycisk ✓ Sprawdź) — skrypt JSON wewnątrz znacznika:
 
 ```html
