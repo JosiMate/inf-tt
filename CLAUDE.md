@@ -48,6 +48,19 @@ Informatyka, zakres rozszerzony: klasa **1TT** (`docs/klasa-1/`) i **3TT** (`doc
 | `narzedzia/` | `sprawdz_pytania.py`, `zadania6.py` (+ `zadania6.json`), `prompty/` |
 | **nie czytaj** | `docs/assets/pyodide/`, `docs/assets/js/docx.umd.js`, `Claude outputs/`, `qr/`, `site/` |
 
+## Wymagania edukacyjne — punkt wyjścia każdego tematu
+
+Temat wynika z wymagań na oceny, nie odwrotnie. Zanim cokolwiek napiszesz:
+
+1. **Znajdź wymagania tematu** (gdzie — niżej). Czytaj tylko blok jego działu, nie całą stronę.
+2. **„O tym temacie”:** godziny, dział i zapisy podstawy programowej przepisz z tabeli działu — kodów nie wymyślaj.
+3. **Kryteria sukcesu** (1. osoba) = wymagania na 2–5 dotyczące tego tematu, przełożone na język ucznia. Każde takie wymaganie ma pokrycie w ćwiczeniu, „Przewiduj” albo polu karty pracy.
+4. **Stopniowanie ćwiczeń jak w wymaganiach:** konieczne/podstawowe (2–3) → z podpowiedziami (4) → samodzielne, problemowe (5). Wymagania na 6 realizują zadania działowe (`zadania6`), nie temat.
+5. **Karta pracy:** pole `poziom` = poziom wymagań, który to pole sprawdza.
+6. Wymagań **nie zmieniaj** bez polecenia (strona musi zgadzać się z dokumentem `docs/pliki/wymagania-edukacyjne-*.docx`). Rozjazd temat ↔ wymagania wpisz do „Do sprawdzenia”.
+
+**Gdzie:** `docs/klasa-1/wymagania-i-bhp.md` (1TT) i `docs/klasa-3/wymagania-i-bhp.md` (3TT), sekcja „Wymagania na poszczególne oceny” — blok `??? abstract "Dział …"` z tabelą *Temat | Godz. | Zapisy podstawy programowej* i listami ocen 2–6. Szukaj: `grep -n "Dział \|<tytuł tematu>" docs/klasa-N/wymagania-i-bhp.md`, potem Read z offset/limit.
+
 ## Wzorzec do naśladowania
 
 - programowanie: `docs/klasa-3/wyszukiwanie-wzorca.md` + karta `docs/assets/karty/wyszukiwanie-wzorca.json`
