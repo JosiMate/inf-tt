@@ -9,7 +9,7 @@ Informatyka, zakres rozszerzony: klasa **1TT** (`docs/klasa-1/`) i **3TT** (`doc
 1. **Commit i push robi Józef.** Nie uruchamiaj `git add`, `git commit`, `git push`
    (są zablokowane w `.claude/settings.json`). Na koniec podaj listę zmienionych plików.
 2. **Repozytorium jest publiczne.** Klucze, rozwiązania, scenariusze i prawdziwe arkusze
-   sprawdzianów trafiają tylko do `../_materialy-nauczycielskie/<klasa>`, nigdy tutaj.
+   sprawdzianów trafiają tylko do `../_materialy-nauczycielskie/1TT` (klasa-1) albo `/3TT` (klasa-3), nigdy tutaj.
 3. **Nie zmieniaj** `id` pól w kartach pracy, `data-karta`, `id` pytań w bankach ani tekstu
    wierszy w spisach tematów — przeglądarki uczniów trzymają pod nimi postęp.
 4. Pliki UTF-8, końce linii pilnuje `.gitattributes`. Zmieniaj fragmenty (Edit), nie

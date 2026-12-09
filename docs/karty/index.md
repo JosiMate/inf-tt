@@ -118,6 +118,11 @@ otwierasz, klikając nazwę tematu.
     "plik": "reprezentacja-liczb",
     "tytul": "Klasa 3 · Reprezentacja liczb rzeczywistych",
     "url": "../klasa-3/reprezentacja-liczb/#karta"
+  },
+  {
+    "plik": "bledy-w-obliczeniach",
+    "tytul": "Klasa 3 · Błędy w obliczeniach",
+    "url": "../klasa-3/bledy-w-obliczeniach/#karta"
   }
 ]
 </script>

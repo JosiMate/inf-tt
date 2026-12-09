@@ -1,0 +1,209 @@
+{
+ "id": "inf-tt-bledy-w-obliczeniach",
+ "tytul": "Błędy w obliczeniach",
+ "przedmiot": "PCEiKZ Szczucin · informatyka, zakres rozszerzony · klasa 3",
+ "klasa": "3TT",
+ "sufiks": "BLEDY",
+ "zadania": [
+  {
+   "nr": 1,
+   "tytul": "Pojęcia",
+   "poziom": "wymagania konieczne · ocena 2",
+   "polecenie": "Ćwiczenie 1, punkty 3 i 4, oraz sekcje 1, 2 i 4 strony. Odpowiadaj własnymi słowami.",
+   "pola": [
+    {
+     "typ": "tekst",
+     "id": "z1_bezwzgledny",
+     "wiersze": 2,
+     "pytanie": "Co to jest błąd bezwzględny? Podaj wzór."
+    },
+    {
+     "typ": "tekst",
+     "id": "z1_wzgledny",
+     "wiersze": 3,
+     "pytanie": "Co to jest błąd względny? Podaj wzór i napisz, dlaczego mówi więcej niż bezwzględny."
+    },
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z1_rodzaje_a",
+       "(a) liczba 0.1 w pamięci komputera — rodzaj błędu i uzasadnienie",
+       ""
+      ],
+      [
+       "z1_rodzaje_b",
+       "(b) e ≈ 1 + 1 + 1/2 + 1/6 — rodzaj błędu i uzasadnienie",
+       ""
+      ],
+      [
+       "z1_rodzaje_c",
+       "(c) 1e16 + 1 daje 1e16 — rodzaj błędu i uzasadnienie",
+       ""
+      ],
+      [
+       "z1_rodzaje_d",
+       "(d) przyjęcie π ≈ 22/7 — rodzaj błędu i uzasadnienie",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z1_stabilny",
+     "wiersze": 4,
+     "pytanie": "Czym różni się algorytm stabilny od niestabilnego? Podaj jeden przykład algorytmu niestabilnego."
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "tytul": "Liczę błędy",
+   "poziom": "wymagania konieczne i podstawowe · oceny 2–3",
+   "polecenie": "Ćwiczenie 1, punkty 1 i 2, oraz ćwiczenie 2. Obliczenia na kartce rób przed uruchomieniem programu.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z2_blad_abs",
+       "Błąd bezwzględny: 1/3 zapisano jako 0,333",
+       ""
+      ],
+      [
+       "z2_blad_wzgl",
+       "Błąd względny (w procentach): 1/3 zapisano jako 0,333",
+       ""
+      ],
+      [
+       "z2_odcinki",
+       "Który pomiar jest dokładniejszy: 49 cm zamiast 50 cm czy 999 m zamiast 1 km? Podaj oba błędy względne",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z2_kod",
+     "wiersze": 8,
+     "pytanie": "Wklej swoją funkcję bledy."
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "tytul": "Równanie kwadratowe",
+   "poziom": "wymagania podstawowe · ocena 3",
+   "polecenie": "Ćwiczenie 3 i sekcja 4 strony. Komplet testów zadania 2 ma przechodzić.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z3_klasyczny",
+       "Mniejszy co do modułu pierwiastek x² + 10⁸x + 1 = 0 — wzór klasyczny (wynik funkcji)",
+       ""
+      ],
+      [
+       "z3_stabilny",
+       "Ten sam pierwiastek — wzór stabilny (wynik funkcji)",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_dlaczego",
+     "wiersze": 5,
+     "pytanie": "Dlaczego wzór klasyczny gubi cyfry dla tego równania, a stabilny nie? Wskaż konkretne działanie, w którym ginie dokładność."
+    },
+    {
+     "typ": "tekst",
+     "id": "z3_kod",
+     "wiersze": 10,
+     "pytanie": "Wklej swoją funkcję pierwiastki_stabilne."
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "tytul": "Poprawiam program",
+   "poziom": "wymagania rozszerzające · ocena 4",
+   "polecenie": "Ćwiczenia 4 i 5. Komplet testów zadań 1–4 ma przechodzić.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z4_szereg",
+       "e_z_szeregu(1e-10): przybliżenie i liczba wyrazów",
+       ""
+      ],
+      [
+       "z4_blad_obciecia",
+       "Błąd obcięcia dla eps = 1e-10 (|math.e − przybliżenie|)",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z4_kod",
+     "wiersze": 6,
+     "pytanie": "Wklej poprawioną funkcję roznica_pierwiastkow."
+    },
+    {
+     "typ": "tekst",
+     "id": "z4_co_zmienilem",
+     "wiersze": 5,
+     "pytanie": "Co zmieniłeś w funkcji roznica_pierwiastkow i dlaczego to pomaga? Wskaż, które działanie w pierwotnej wersji gubiło cyfry."
+    },
+    {
+     "typ": "zrzut",
+     "id": "z4_zrzut",
+     "opis": "wynik testów zadań 1–4"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "tytul": "Typ ma znaczenie",
+   "poziom": "wymagania dopełniające · ocena 5",
+   "polecenie": "Ćwiczenia 6 i 7 oraz sekcje 5 i 6 strony.",
+   "pola": [
+    {
+     "typ": "tabela",
+     "wiersze": [
+      [
+       "z5_float",
+       "Dziesięć razy dodane 0.1 jako float (pętla +=): wynik i błąd bezwzględny względem 1",
+       ""
+      ],
+      [
+       "z5_decimal",
+       "To samo w Decimal(\"0.1\"): wynik i błąd bezwzględny",
+       ""
+      ],
+      [
+       "z5_wariancja_wyniki",
+       "Wariancja [1e9+4, 1e9+7, 1e9+13, 1e9+16]: wzór skrócony / wzór dwuprzebiegowy",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_wariancja",
+     "wiersze": 5,
+     "pytanie": "Dlaczego wzór skrócony na wariancję zawodzi dla tych danych, a dwuprzebiegowy nie?"
+    },
+    {
+     "typ": "tekst",
+     "id": "z5_wniosek",
+     "wiersze": 6,
+     "pytanie": "Czy zamiana float na Decimal zawsze naprawia niestabilny algorytm? Uzasadnij na przykładzie równania kwadratowego z ćwiczenia 7 (28 cyfr i 8 cyfr). Dobierz typ (float, Decimal, Fraction) do: rachunku w sklepie, symulacji lotu rakiety, dokładnego wyniku 1/3 + 1/6."
+    }
+   ]
+  }
+ ]
+}
