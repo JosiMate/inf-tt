@@ -52,7 +52,7 @@ Informatyka, zakres rozszerzony: klasa **1TT** (`docs/klasa-1/`) i **3TT** (`doc
 
 Temat wynika z wymagań na oceny, nie odwrotnie. Zanim cokolwiek napiszesz:
 
-1. **Znajdź wymagania tematu** (gdzie — niżej). Czytaj tylko blok jego działu, nie całą stronę.
+1. **Znajdź wymagania tematu.** Wymagania edukacyjne to zawsze pierwszy temat serwisu (`wymagania-i-bhp.md`) — szczegóły niżej. Czytaj tylko blok jego działu, nie całą stronę.
 2. **„O tym temacie”:** godziny, dział i zapisy podstawy programowej przepisz z tabeli działu — kodów nie wymyślaj.
 3. **Kryteria sukcesu** (1. osoba) = wymagania na 2–5 dotyczące tego tematu, przełożone na język ucznia. Każde takie wymaganie ma pokrycie w ćwiczeniu, „Przewiduj” albo polu karty pracy.
 4. **Stopniowanie ćwiczeń jak w wymaganiach:** konieczne/podstawowe (2–3) → z podpowiedziami (4) → samodzielne, problemowe (5). Wymagania na 6 realizują zadania działowe (`zadania6`), nie temat.
